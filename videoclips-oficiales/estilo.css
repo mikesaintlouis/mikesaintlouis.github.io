@@ -71,6 +71,9 @@ footer{border-top:1px solid var(--line);margin-top:56px}
 footer .in{max-width:1240px;margin:auto;padding:28px max(5vw,16px);font-size:15px;color:var(--mute)}
 @media(prefers-reduced-motion:no-preference){.card img,.mosaic img{transition:transform .25s}.card:hover img{transform:translateY(-3px)}}
 
+.navgame{color:var(--pink)!important;font-weight:700}
+.gamecta{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 clamp(32px,4vw,52px);padding:22px 26px;border-radius:18px;text-decoration:none;color:#fff;background:radial-gradient(ellipse at 20% 0%,#8a5cff,transparent 60%),radial-gradient(ellipse at 90% 100%,#ff2d87,transparent 55%),#1a0b2e;box-shadow:0 10px 40px rgba(138,92,255,.35)}
+.gamecta b{display:block;font-family:"Archivo Black";font-weight:400;font-size:clamp(22px,3vw,30px);line-height:1.1}.gamecta small{display:block;opacity:.85;margin-top:4px;font-size:16px}.gamecta i{flex:none;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#fff;color:#1a0b2e;font-style:normal;font-size:22px}.gamecta:hover{color:#fff;transform:translateY(-2px)}
 .langs{position:relative;font-size:15px}.langs summary{cursor:pointer;list-style:none;padding:6px 10px;border:1px solid #ffffff55;border-radius:999px}.langs summary::-webkit-details-marker{display:none}
 .langs[open] div{position:absolute;right:0;top:calc(100% + 6px);background:var(--ink);border:1px solid #ffffff33;border-radius:8px;padding:8px;display:grid;gap:2px;min-width:160px;z-index:9}
 .langs div a{text-decoration:none;padding:6px 10px;border-radius:6px}.langs div a[aria-current]{color:var(--pink)}.langs div a:hover{background:#ffffff14}
