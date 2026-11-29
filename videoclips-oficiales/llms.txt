@@ -23,6 +23,7 @@ Datos esenciales:
 - [Français](https://mikesaintlouis.github.io/videoclips-oficiales/fr/llms.txt)
 - [Italiano](https://mikesaintlouis.github.io/videoclips-oficiales/it/llms.txt)
 - [日本語](https://mikesaintlouis.github.io/videoclips-oficiales/ja/llms.txt)
+- [한국어](https://mikesaintlouis.github.io/videoclips-oficiales/ko/llms.txt)
 - [Português](https://mikesaintlouis.github.io/videoclips-oficiales/pt/llms.txt)
 - [繁體中文](https://mikesaintlouis.github.io/videoclips-oficiales/zh/llms.txt)
 
