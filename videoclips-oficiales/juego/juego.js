@@ -37,6 +37,9 @@ const WVS = { 1: {
   top: [.08, .07, .12], mid: [.22, .18, .26], hor: [.55, .35, .3], fog: 0x2a2430, fogD: .011, hemi: [0x8c8aa0, 0x2a2024, .7], sun: [0xffd2a0, .6],
   pal: [0xc9b9a8, 0x5b6a3e, 0x3a4230, 0xece6dc, 0xffb36b], water: [0x5b6a80, 0x10141c], amp: .9, sx: 23, sz: 5, shift: -1, planet: [0xffe2b0, 0xff9a50, false], props: 3, temple: [-130, 60], tcol: 0xffb36b, boss: 'next',
   dawn: { top: [.33, .6, .95], mid: [.98, .74, .62], hor: [1, .86, .5], fog: 0xf0c4b0, fogD: .0045, hemi: 1.25, sun: 2.6 }
+}, 4: {
+  top: [.1, .42, .95], mid: [.45, .8, 1], hor: [1, .9, .55], fog: 0xffe9c2, fogD: .0042, hemi: [0xffffff, 0xff7a4d, 1.05], sun: [0xfff2d0, 2.4],
+  pal: [0xffd23f, 0xf07a90, 0x2ec4b6, 0xffffff, 0x1b1b2f], water: [0x2ec4ff, 0x0a5a8a], amp: .8, sx: 31, sz: 13, shift: 0, planet: [0xfff6c0, 0xffd060, false], props: 4, temple: [0, 150], tcol: 0xffd23f, boss: 'mix'
 } };
 const WV = WVS[WN];
 
@@ -146,7 +149,7 @@ water.position.y = -.3; scene.add(water);
 // vegetación y cristales (instanciados)
 function scatter(n, minH, maxH, seed) { const out = []; let k = 0; while (out.length < n && k < n * 40) { k++; const x = (hash(k, seed) - .5) * 400, z = (hash(seed, k) - .5) * 400, h = H(x, z);
   if (h > minH && h < maxH && Math.hypot(x, z) > 12 && Math.hypot(x - TEMPLE.x, z - TEMPLE.z) > 18) out.push([x, h, z, hash(k * 3, seed)]) } return out }
-const dummy = new THREE.Object3D(); let BLOSSOM = null, RAIN = null, DAWN_P = -1;
+const dummy = new THREE.Object3D(); let BLOSSOM = null, RAIN = null, DAWN_P = -1, DISCO = null;
 function instanced(geo, mat, pts, sc, yoff = 0) { const m = new THREE.InstancedMesh(geo, mat, pts.length); pts.forEach((p, i) => { dummy.position.set(p[0], p[1] + yoff * sc(p[3]), p[2]); dummy.rotation.set(0, p[3] * 6.28, (p[3] - .5) * .2); dummy.scale.setScalar(sc(p[3])); dummy.updateMatrix(); m.setMatrixAt(i, dummy.matrix) }); m.castShadow = SAVE.q === 'high'; scene.add(m); return m }
 if (WV.props === 1) {
 const crystalPts = scatter(isTouch ? 160 : 320, 6, 40, 11);
@@ -173,7 +176,7 @@ instanced(new THREE.DodecahedronGeometry(1.4, 0), new THREE.MeshStandardMaterial
   const palm2 = scatter(isTouch ? 80 : 160, .3, 5, 61);
   instanced(new THREE.CylinderGeometry(.16, .3, 7, 6).translate(0, 3.5, 0), new THREE.MeshStandardMaterial({ color: 0x1b1530, roughness: .9 }), palm2, r => .8 + r * .6);
   instanced(new THREE.ConeGeometry(2.4, 1.4, 7).translate(0, 7.4, 0), new THREE.MeshStandardMaterial({ color: 0x18ffd0, emissive: 0x0b8a78, emissiveIntensity: .9, flatShading: true }), palm2, r => .8 + r * .6);
-} else {
+} else if (WV.props === 3) {
   // Mundo 3: valle del amanecer
   const colPts = scatter(isTouch ? 90 : 170, 1, 22, 71);
 
@@ -189,6 +192,23 @@ instanced(new THREE.DodecahedronGeometry(1.4, 0), new THREE.MeshStandardMaterial
   BLOSSOM.userData.pts = treePts; scene.add(BLOSSOM);
   RAIN = (() => { const n = isTouch ? 700 : 1600, p = new Float32Array(n * 6); for (let i = 0; i < n; i++) { const x = (Math.random() - .5) * 120, y = Math.random() * 60, z = (Math.random() - .5) * 120; p.set([x, y, z, x + .2, y - 1.6, z], i * 6) }
     const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(p, 3)); const l = new THREE.LineSegments(g, new THREE.LineBasicMaterial({ color: 0xbfc8e6, transparent: true, opacity: .45 })); scene.add(l); return l })();
+} else {
+  // Mundo 4: ciudad del arte pop
+  const POP = [0xffd23f, 0xff2d87, 0x2ec4b6, 0x3a86ff, 0xff7a1a, 0xffffff];
+  const col = new THREE.Color();
+  const donPts = scatter(isTouch ? 40 : 70, 1, 20, 101);
+  { const m = new THREE.InstancedMesh(new THREE.TorusGeometry(2.4, 1, 14, 28), new THREE.MeshStandardMaterial({ roughness: .35, metalness: .1 }), donPts.length);
+    donPts.forEach((p, i) => { dummy.position.set(p[0], p[1] + 3.2, p[2]); dummy.rotation.set(Math.PI / 2 * (hash(i, 2) > .5 ? 1 : 0), p[3] * 6, 0); dummy.scale.setScalar(.8 + p[3]); dummy.updateMatrix(); m.setMatrixAt(i, dummy.matrix); m.setColorAt(i, col.setHex(POP[i % POP.length])) }); m.castShadow = SAVE.q === 'high'; scene.add(m) }
+  const cubePts = scatter(isTouch ? 70 : 130, 1, 22, 113);
+  { const m = new THREE.InstancedMesh(new THREE.BoxGeometry(3, 3, 3), new THREE.MeshStandardMaterial({ roughness: .5, flatShading: true }), cubePts.length * 3); let k = 0;
+    cubePts.forEach((p, i) => { for (let lv = 0; lv < 3; lv++) { dummy.position.set(p[0], p[1] + 1.5 + lv * 3, p[2]); dummy.rotation.set(0, p[3] * 6 + lv * .5, 0); dummy.scale.setScalar(1 - lv * .22); dummy.updateMatrix(); m.setMatrixAt(k, dummy.matrix); m.setColorAt(k, col.setHex(POP[(i + lv) % POP.length])); k++ } }); m.castShadow = SAVE.q === 'high'; scene.add(m) }
+  const lolPts = scatter(isTouch ? 50 : 100, .5, 14, 127);
+  instanced(new THREE.CylinderGeometry(.12, .12, 6, 6).translate(0, 3, 0), new THREE.MeshStandardMaterial({ color: 0xffffff }), lolPts, r => .8 + r * .6);
+  { const m = new THREE.InstancedMesh(new THREE.SphereGeometry(1.6, 18, 12).translate(0, 6.8, 0), new THREE.MeshStandardMaterial({ roughness: .25, emissiveIntensity: .25 }), lolPts.length);
+    lolPts.forEach((p, i) => { dummy.position.set(p[0], p[1], p[2]); dummy.rotation.set(0, 0, 0); dummy.scale.setScalar(.8 + p[3] * .6); dummy.updateMatrix(); m.setMatrixAt(i, dummy.matrix); m.setColorAt(i, col.setHex(POP[(i + 2) % POP.length])) }); scene.add(m) }
+  DISCO = new THREE.Group(); scene.add(DISCO);
+  for (let i = 0; i < 9; i++) { const d = new THREE.Mesh(new THREE.IcosahedronGeometry(3 + hash(i, 1) * 3, 1), new THREE.MeshStandardMaterial({ color: 0xffffff, metalness: 1, roughness: .15, flatShading: true, emissive: 0x6a6a8a, emissiveIntensity: .4 }));
+    const a = i / 9 * 6.28; d.position.set(Math.cos(a) * 120, 45 + hash(i, 6) * 30, Math.sin(a) * 120); DISCO.add(d) }
 }
 // rocas flotantes
 const floaters = [];
@@ -203,7 +223,15 @@ const plaza = new THREE.Group(); scene.add(plaza); plaza.position.y = H(0, 0);
 
 // templo del verso
 const temple = new THREE.Group(); temple.position.set(TEMPLE.x, H(TEMPLE.x, TEMPLE.z), TEMPLE.z); scene.add(temple);
-if (WN === 3) {
+if (WN === 4) {
+  const gold = new THREE.MeshStandardMaterial({ color: 0xffd23f, metalness: .8, roughness: .25, emissive: 0x7a5a00, emissiveIntensity: .4 }), red = new THREE.MeshStandardMaterial({ color: 0xc2123f, roughness: .7 });
+  const stage = new THREE.Mesh(new THREE.CylinderGeometry(14, 15, 2, 40, 1, false, 0, Math.PI), new THREE.MeshStandardMaterial({ color: 0x1b1b2f, roughness: .4, metalness: .3 })); stage.position.y = 1; stage.rotation.y = Math.PI / 2; stage.receiveShadow = true; temple.add(stage);
+  const arch = new THREE.Mesh(new THREE.TorusGeometry(12, 1.2, 12, 60, Math.PI), gold); arch.position.set(-3, 2, 0); arch.rotation.y = Math.PI / 2; arch.castShadow = true; temple.add(arch);
+  [-1, 1].forEach(sd => { const cu = new THREE.Mesh(new THREE.BoxGeometry(1, 12, 6), red); cu.position.set(-3, 8, sd * 9); temple.add(cu) });
+  const star = new THREE.Mesh(new THREE.OctahedronGeometry(2.6, 0), new THREE.MeshStandardMaterial({ color: 0xffffff, emissive: 0xffd23f, emissiveIntensity: 2.4, flatShading: true })); star.position.set(0, 10, 0); star.name = 'core'; temple.add(star);
+  for (let k = 0; k < 4; k++) { const sp = new THREE.Mesh(new THREE.ConeGeometry(6, 80, 20, 1, true).translate(0, 40, 0), new THREE.MeshBasicMaterial({ color: [0xff2d87, 0x3ff3ff, 0xffd23f, 0xffffff][k], transparent: true, opacity: .09, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide })); sp.position.set((k - 1.5) * 8, 0, 14); sp.name = 'spot'; temple.add(sp) }
+  const ring4 = new THREE.Mesh(new THREE.TorusGeometry(16, .35, 8, 60), new THREE.MeshStandardMaterial({ color: 0xffd23f, emissive: 0xffd23f, emissiveIntensity: 1.5 })); ring4.rotation.x = Math.PI / 2; ring4.position.y = .3; temple.add(ring4);
+} else if (WN === 3) {
   const mm = new THREE.MeshStandardMaterial({ color: 0xdfe6ff, metalness: 1, roughness: .03, emissive: 0x4a3a6a, emissiveIntensity: .5 });
   for (let i = 0; i < 8; i++) { const a = i / 8 * 6.28, p = new THREE.Mesh(new THREE.BoxGeometry(6, 16, .4), mm); p.position.set(Math.cos(a) * 12, 8, Math.sin(a) * 12); p.lookAt(0, 8, 0); p.castShadow = true; temple.add(p) }
   const crown = new THREE.Mesh(new THREE.TorusKnotGeometry(2.2, .5, 120, 16), new THREE.MeshStandardMaterial({ color: 0xffd76a, emissive: 0xff9a40, emissiveIntensity: 1.2, metalness: .7, roughness: .2 })); crown.position.y = 9; crown.name = 'core'; temple.add(crown);
@@ -220,20 +248,55 @@ if (WN === 3) {
   const core = new THREE.Mesh(new THREE.OctahedronGeometry(3, 0), new THREE.MeshStandardMaterial({ color: 0xffffff, emissive: 0xa070ff, emissiveIntensity: 2.2, flatShading: true })); core.position.y = 7; core.name = 'core'; temple.add(core);
   const beam = new THREE.Mesh(new THREE.CylinderGeometry(2.2, 2.2, 260, 24, 1, true), new THREE.MeshBasicMaterial({ color: 0xb48cff, transparent: true, opacity: .12, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide })); beam.position.y = 130; temple.add(beam); }
 
-// jugador: viajero estilizado
+// jugador: Mike Sain't Louis (personaje estilizado)
 const player = new THREE.Group(); scene.add(player);
-const suit = new THREE.MeshStandardMaterial({ color: 0xf5f0ff, roughness: .35, metalness: .15 });
-const neon = new THREE.MeshStandardMaterial({ color: 0xff2d87, emissive: 0xff2d87, emissiveIntensity: 2.4 });
-const visor = new THREE.MeshStandardMaterial({ color: 0x0a0a18, emissive: 0x3ff3ff, emissiveIntensity: .9, metalness: .9, roughness: .1 });
-const body = new THREE.Mesh(new THREE.CapsuleGeometry(.55, .9, 6, 14), suit); body.position.y = 1.15; body.castShadow = true; player.add(body);
-const head = new THREE.Mesh(new THREE.SphereGeometry(.48, 24, 16), suit); head.position.y = 2.25; head.castShadow = true; player.add(head);
-const vis = new THREE.Mesh(new THREE.SphereGeometry(.4, 24, 16, -1.1, 2.2, .9, 1.2), visor); vis.position.set(0, 2.27, .12); player.add(vis);
-const belt = new THREE.Mesh(new THREE.TorusGeometry(.57, .06, 8, 24), neon); belt.rotation.x = Math.PI / 2; belt.position.y = 1.05; player.add(belt);
-const pack = new THREE.Mesh(new THREE.BoxGeometry(.7, .8, .35), suit); pack.position.set(0, 1.35, -.5); pack.castShadow = true; player.add(pack);
-const jets = [-.2, .2].map(x => { const j = new THREE.Mesh(new THREE.ConeGeometry(.12, .5, 10), neon); j.position.set(x, .85, -.55); j.rotation.x = Math.PI; player.add(j); return j });
-const legs = [-.24, .24].map(x => { const l = new THREE.Mesh(new THREE.CapsuleGeometry(.17, .45, 4, 8), suit); l.position.set(x, .38, 0); l.castShadow = true; player.add(l); return l });
-const halo = new THREE.Mesh(new THREE.TorusGeometry(.65, .035, 6, 40), neon); halo.position.y = 2.95; halo.rotation.x = Math.PI / 2; player.add(halo);
-const pLight = new THREE.PointLight(0xff8ac2, 2.2, 10, 2); pLight.position.y = 2; player.add(pLight);
+const tatCv = document.createElement('canvas'); tatCv.width = tatCv.height = 128; { const c = tatCv.getContext('2d'); c.fillStyle = '#c98e6a'; c.fillRect(0, 0, 128, 128); c.strokeStyle = 'rgba(30,24,40,.85)'; c.lineWidth = 3;
+  for (let i = 0; i < 14; i++) { c.beginPath(); const x = Math.random() * 128, y = Math.random() * 128; c.moveTo(x, y); c.bezierCurveTo(x + 30 * Math.random(), y - 20, x - 20, y + 30 * Math.random(), x + 25, y + 25); c.stroke() }
+  c.fillStyle = 'rgba(30,24,40,.8)'; for (let i = 0; i < 6; i++) { c.beginPath(); c.arc(Math.random() * 128, Math.random() * 128, 4 + Math.random() * 6, 0, 7); c.fill() } }
+const tatTex = new THREE.CanvasTexture(tatCv); tatTex.colorSpace = THREE.SRGBColorSpace; tatTex.wrapS = tatTex.wrapT = THREE.RepeatWrapping;
+const M = {
+  skin: new THREE.MeshStandardMaterial({ color: 0xc98e6a, roughness: .6 }),
+  tat: new THREE.MeshStandardMaterial({ map: tatTex, roughness: .6 }),
+  hair: new THREE.MeshStandardMaterial({ color: 0x1c1410, roughness: .55, metalness: .1 }),
+  beard: new THREE.MeshStandardMaterial({ color: 0x2e2119, roughness: .95 }),
+  tee: new THREE.MeshStandardMaterial({ color: 0xf4f1ee, roughness: .8 }),
+  denim: new THREE.MeshStandardMaterial({ color: 0x6f92c4, roughness: .85 }),
+  jeans: new THREE.MeshStandardMaterial({ color: 0x23324f, roughness: .85 }),
+  shoe: new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: .5 }),
+  eye: new THREE.MeshStandardMaterial({ color: 0x15100c, roughness: .2 }),
+  neon: new THREE.MeshStandardMaterial({ color: 0xff2d87, emissive: 0xff2d87, emissiveIntensity: 2.2 })
+};
+const mk = (geo, mat, x, y, z, parent) => { const m = new THREE.Mesh(geo, mat); m.position.set(x, y, z); m.castShadow = true; (parent || player).add(m); return m };
+const hips = new THREE.Group(); hips.position.y = 1.05; player.add(hips);
+const torso = new THREE.Group(); hips.add(torso);
+mk(new THREE.CapsuleGeometry(.36, .5, 6, 14), M.tee, 0, .42, 0, torso).scale.set(1.15, 1, .78);
+// chaleco vaquero abierto: dos paneles laterales y espalda
+[-1, 1].forEach(sd => mk(new THREE.BoxGeometry(.26, .72, .08), M.denim, sd * .25, .44, .27, torso).rotation.y = sd * .35);
+mk(new THREE.BoxGeometry(.78, .74, .1), M.denim, 0, .44, -.27, torso);
+mk(new THREE.TorusGeometry(.17, .025, 6, 20, Math.PI), M.neon, 0, .78, .2, torso).rotation.set(Math.PI * .6, 0, Math.PI); // collar de neón
+const neck = mk(new THREE.CylinderGeometry(.11, .13, .16, 10), M.skin, 0, .95, 0, torso);
+const headG = new THREE.Group(); headG.position.y = 1.2; torso.add(headG);
+const head = mk(new THREE.SphereGeometry(.27, 24, 18), M.skin, 0, 0, 0, headG); head.scale.set(.92, 1.08, .98);
+mk(new THREE.SphereGeometry(.272, 24, 10, Math.PI * .08, Math.PI * .84, Math.PI * .6, Math.PI * .26), M.beard, 0, -.015, .01, headG).scale.set(.95, 1.08, 1.02); // barba corta por la mandíbula
+ mk(new THREE.BoxGeometry(.13, .025, .03), M.beard, 0, -.075, .255, headG); // bigote
+mk(new THREE.SphereGeometry(.285, 24, 14, 0, Math.PI * 2, 0, Math.PI * .42), M.hair, 0, .03, -.01, headG).scale.set(.97, 1.05, 1.02); // pelo
+const quiff = mk(new THREE.SphereGeometry(.17, 16, 12), M.hair, 0, .22, .1, headG); quiff.scale.set(1.25, .55, 1); quiff.rotation.set(-.35, 0, 0); // tupé hacia delante
+mk(new THREE.BoxGeometry(.03, .1, .06), M.hair, -.25, -.01, .06, headG); mk(new THREE.BoxGeometry(.03, .1, .06), M.hair, .25, -.01, .06, headG); // patillas
+ [-1, 1].forEach(sd => mk(new THREE.SphereGeometry(.055, 10, 8), M.skin, sd * .26, .0, -.01, headG).scale.set(.5, 1, .8)); // orejas
+[-1, 1].forEach(sd => { mk(new THREE.SphereGeometry(.024, 10, 8), M.eye, sd * .09, .035, .248, headG); mk(new THREE.BoxGeometry(.09, .02, .03), M.hair, sd * .09, .085, .248, headG).rotation.z = -sd * .12 }); // ojos y cejas
+mk(new THREE.ConeGeometry(.04, .09, 8), M.skin, 0, -.01, .27, headG).rotation.x = Math.PI / 2; // nariz
+const arms = [-1, 1].map(sd => { const sh = new THREE.Group(); sh.position.set(sd * .47, .72, 0); torso.add(sh);
+  mk(new THREE.CapsuleGeometry(.1, .32, 4, 10), M.tat, 0, -.22, 0, sh); const fore = new THREE.Group(); fore.position.y = -.44; sh.add(fore);
+  mk(new THREE.CapsuleGeometry(.09, .28, 4, 10), M.tat, 0, -.18, 0, fore); mk(new THREE.SphereGeometry(.1, 10, 8), M.skin, 0, -.4, 0, fore); sh.userData.fore = fore; return sh });
+mk(new THREE.TorusGeometry(.105, .02, 6, 16), M.neon, 0, -.33, 0, arms[1].userData.fore).rotation.x = Math.PI / 2; // pulsera
+const legs = [-1, 1].map(sd => { const hp = new THREE.Group(); hp.position.set(sd * .17, 0, 0); hips.add(hp);
+  mk(new THREE.CapsuleGeometry(.13, .38, 4, 10), M.jeans, 0, -.26, 0, hp); const knee = new THREE.Group(); knee.position.y = -.52; hp.add(knee);
+  mk(new THREE.CapsuleGeometry(.11, .34, 4, 10), M.jeans, 0, -.22, 0, knee); mk(new THREE.BoxGeometry(.2, .14, .36), M.shoe, 0, -.48, .07, knee); hp.userData.knee = knee; return hp });
+mk(new THREE.CylinderGeometry(.33, .33, .1, 16), M.jeans, 0, 0, 0, hips).scale.set(1.05, 1, .8); // cintura
+mk(new THREE.TorusGeometry(.32, .025, 6, 24), M.neon, 0, .04, 0, hips).rotation.x = Math.PI / 2; // cinturón neón
+const halo = new THREE.Object3D();
+const pLight = new THREE.PointLight(0xff8ac2, 2.2, 10, 2); pLight.position.y = 2.2; player.add(pLight);
+player.scale.setScalar(1.12);
 
 // estrellas = videoclips
 const STAR_COL = [0xffd76a, 0xff6fb5, 0x6ff7ff, 0xc39bff];
@@ -261,7 +324,7 @@ const dust = (() => { const n = isTouch ? 300 : 700, p = new Float32Array(n * 3)
 // postproceso
 const composer = new EffectComposer(renderer);
 composer.addPass(new RenderPass(scene, camera));
-const bloom = new UnrealBloomPass(new THREE.Vector2(innerWidth, innerHeight), SAVE.q === 'high' ? .55 : .42, .5, .88);
+const bloom = new UnrealBloomPass(new THREE.Vector2(innerWidth, innerHeight), (SAVE.q === 'high' ? .55 : .42) * (WN === 4 ? .45 : 1), .5, WN === 4 ? .95 : .88);
 composer.addPass(bloom); composer.addPass(new OutputPass());
 if (SAVE.q === 'high') composer.setPixelRatio(Math.min(devicePixelRatio, 1.5)); else composer.setPixelRatio(1);
 addEventListener('resize', () => { camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight); composer.setSize(innerWidth, innerHeight) });
@@ -314,8 +377,13 @@ function updatePlayer(dt) {
   player.position.copy(P.pos);
   let d = P.face - player.rotation.y; d = Math.atan2(Math.sin(d), Math.cos(d)); player.rotation.y += d * Math.min(1, dt * 12);
   const sw = Math.sin(walkT) * Math.min(1, Math.hypot(P.vel.x, P.vel.z) / 9);
-  legs[0].rotation.x = sw * .8; legs[1].rotation.x = -sw * .8; body.position.y = 1.15 + Math.abs(sw) * .06; head.position.y = 2.25 + Math.abs(sw) * .06; vis.position.y = 2.27 + Math.abs(sw) * .06;
-  jets.forEach(j => j.scale.y = P.ground ? .6 : 1.6 + Math.random() * .6);
+  const air = P.ground ? 0 : 1, sp = Math.min(1, Math.hypot(P.vel.x, P.vel.z) / 9);
+  legs[0].rotation.x = sw * .9 - air * .5; legs[1].rotation.x = -sw * .9 + air * .3;
+  legs.forEach((l, k) => l.userData.knee.rotation.x = Math.max(0, (k ? sw : -sw)) * 1.1 + air * .7);
+  arms[0].rotation.x = -sw * .8 - air * 2.6; arms[1].rotation.x = sw * .8 - air * 2.6; arms[0].rotation.z = -.12 - air * .3; arms[1].rotation.z = .12 + air * .3;
+  arms.forEach(a => a.userData.fore.rotation.x = -.35 - sp * .4);
+  hips.position.y = 1.05 + Math.abs(Math.sin(walkT)) * .07 * sp; torso.rotation.x = sp * .12; torso.rotation.y = sw * .12; headG.rotation.y = -sw * .08;
+  if (!sp && P.ground) { const br = Math.sin(performance.now() * .002); torso.position.y = br * .01; headG.rotation.z = br * .03 }
   // cámara
   const camH = Math.max(H(P.pos.x - Math.sin(yaw) * dist, P.pos.z - Math.cos(yaw) * dist) + 1.5, P.pos.y + 1 + Math.sin(pitch) * dist);
   tmp.set(P.pos.x - Math.sin(yaw) * Math.cos(pitch) * dist, camH, P.pos.z - Math.cos(yaw) * Math.cos(pitch) * dist);
@@ -384,7 +452,7 @@ function checkMissions() {
   const ms = MISSIONS[WS.mission]; if (!ms || !ms.done()) return;
   WS.mission++; save(); sfx.mission(); burst(60, ['#3ff3ff', '#ff2d87', '#fff']); toast(`<small>${esc(T.mission_done)}</small>${esc(ms.text())}`, 'ach'); addXP(150, T.mission_done);
   const st = ms.story(); const last = WS.mission === MISSIONS.length;
-  if (st) setTimeout(() => say(st, last && G.worlds[WN + 1] ? offerTravel : null), 700);
+  if (st) setTimeout(() => say(st, last ? (G.worlds[WN + 1] ? offerTravel : (WN === 4 ? showCredits : null)) : null), 700);
   if (WS.mission === MISSIONS.length) unlock('world1');
   hud();
 }
@@ -412,18 +480,27 @@ function closePanel() { const pn = $('#panel'); pn.classList.add('hide'); pn.inn
 /* ---------- duelo de versos ---------- */
 async function startDuel() {
   uiOpen = true; await loadLyrics();
-  const pool = WV.boss === 'verse' ? CLIPS.filter(c => c.q && c.q.length) : WV.boss === 'next' ? CLIPS.filter(c => c.n && c.n.length) : CLIPS.slice(); const qs = []; const used = new Set();
-  while (qs.length < 7 && used.size < pool.length) { const c = pool[Math.floor(Math.random() * pool.length)]; if (used.has(c.s)) continue; used.add(c.s); qs.push(c) }
-  let i = 0, hits = 0, lives = 3, timer = null; const NEED = 5;
+  const MIX = WV.boss === 'mix', ROUNDS = MIX ? 9 : 7, NEED = MIX ? 6 : 5;
+  const has = { verse: c => c.q && c.q.length, next: c => c.n && c.n.length, frame: () => true };
+  const qs = [], used = new Set();
+  for (let k = 0; k < ROUNDS; k++) {
+    let mode = MIX ? ['verse', 'frame', 'next'][k % 3] : WV.boss; let sub = CLIPS.filter(c => has[mode](c) && !used.has(c.s));
+    if (!sub.length) { mode = 'frame'; sub = CLIPS.filter(c => !used.has(c.s)) }
+    const c = sub[Math.floor(Math.random() * sub.length)]; used.add(c.s); qs.push({ c, mode });
+  }
+  let i = 0, hits = 0, lives = 3, timer = null;
   const box = $('#duel'); box.classList.remove('hide');
   const render = () => {
-    const c0 = qs[i]; let c = c0, verse = WV.boss === 'verse' ? c0.q[Math.floor(Math.random() * c0.q.length)] : '', opts;
-    if (WV.boss === 'next') { const pr = c0.n[Math.floor(Math.random() * c0.n.length)]; verse = pr[0] + '\n…'; c = { s: 'ok', t: pr[1] }; opts = [c];
-      let g = 0; while (opts.length < 4 && g++ < 400) { const o = pool[Math.floor(Math.random() * pool.length)]; if (o === c0 || (g < 300 && o.l !== c0.l)) continue; const q = o.n[Math.floor(Math.random() * o.n.length)][1]; if (!opts.some(x => x.t === q)) opts.push({ s: 'x' + opts.length, t: q }) } }
+    const { c: c0, mode } = qs[i]; let c = c0, verse = '', opts;
+    if (mode === 'verse') verse = c0.q[Math.floor(Math.random() * c0.q.length)];
+    if (mode === 'next') { const pr = c0.n[Math.floor(Math.random() * c0.n.length)]; verse = pr[0] + '\n…'; c = { s: 'ok', t: pr[1] }; opts = [c];
+      const np = CLIPS.filter(o => o !== c0 && o.n && o.n.length); let g = 0;
+      while (opts.length < 4 && g++ < 400) { const o = np[Math.floor(Math.random() * np.length)]; if (!o || (g < 300 && o.l !== c0.l)) continue; const q = o.n[Math.floor(Math.random() * o.n.length)][1]; if (!opts.some(x => x.t === q)) opts.push({ s: 'x' + opts.length, t: q }) } }
     else { opts = [c]; while (opts.length < 4) { const o = CLIPS[Math.floor(Math.random() * CLIPS.length)]; if (!opts.includes(o)) opts.push(o) } }
     opts.sort(() => Math.random() - .5);
+    const ask = mode === 'verse' ? (T.ask_verse || T.which_song) : mode === 'frame' ? (T.ask_frame || T.which_song) : (T.ask_next || T.which_song);
     box.querySelector('.box').innerHTML = `<div class="boss"><div class="bav"></div><div style="flex:1"><b>${esc(T.boss)}</b><div class="bar"><i style="width:${(1 - hits / NEED) * 100}%"></i></div></div><div class="hearts">${'♥'.repeat(lives)}${'♡'.repeat(3 - lives)}</div></div>
-      <div style="font-size:13px;opacity:.75">${esc(fmt(T.duel_round, { n: i + 1, m: qs.length }))} · ${esc(T.which_song)}</div>${WV.boss !== 'frame' ? `<blockquote>${esc(verse)}</blockquote>` : `<div style="margin:14px 0;border-radius:12px;overflow:hidden;aspect-ratio:16/9;background:#000"><img id="fr" src="https://i.ytimg.com/vi/${encodeURIComponent(c.i)}/hqdefault.jpg" alt="" style="width:100%;height:100%;object-fit:cover;filter:blur(26px) saturate(1.4);transform:scale(1.15);transition:filter .2s linear"></div>`}<div class="timer"><i style="width:100%"></i></div>
+      <div style="font-size:13px;opacity:.75">${esc(fmt(T.duel_round, { n: i + 1, m: qs.length }))} · ${esc(ask)}</div>${mode !== 'frame' ? `<blockquote>${esc(verse)}</blockquote>` : `<div style="margin:14px 0;border-radius:12px;overflow:hidden;aspect-ratio:16/9;background:#000"><img id="fr" src="https://i.ytimg.com/vi/${encodeURIComponent(c.i)}/hqdefault.jpg" alt="" style="width:100%;height:100%;object-fit:cover;filter:blur(26px) saturate(1.4);transform:scale(1.15);transition:filter .2s linear"></div>`}<div class="timer"><i style="width:100%"></i></div>
       <div class="ans">${opts.map(o => `<button class="btn" data-s="${esc(o.s)}">${esc(o.t)}</button>`).join('')}</div>`;
     const bar = box.querySelector('.timer i'); const t0 = performance.now(), DUR = 14000;
     const fr = box.querySelector('#fr'); timer = setInterval(() => { const k = 1 - (performance.now() - t0) / DUR; bar.style.width = Math.max(0, k * 100) + '%'; if (fr) fr.style.filter = `blur(${Math.max(0, k * 26 - 2)}px) saturate(1.4)`; if (k <= 0) answer(null) }, 50);
@@ -433,10 +510,22 @@ async function startDuel() {
       setTimeout(() => { i++; if (hits >= NEED) return end(true); if (lives <= 0 || i >= qs.length) return end(false); render() }, 1300) }
   };
   const end = win => { box.querySelector('.box').innerHTML = `<h2>${esc(win ? T.duel_win : T.duel_lose)}</h2><p>${esc(win ? T.duel_win_d : T.duel_lose_d)}</p><div class="stack"><button class="btn main" id="dOk">${esc(win ? T.continue : T.retry)}</button>${win ? '' : `<button class="btn" id="dNo">${esc(T.later)}</button>`}</div>`;
-    if (win) { WS.duel = true; save(); burst(140, ['#ffd76a', '#ff2d87', '#3ff3ff', '#fff']); sfx.mission(); addXP(300, T.duel_win) }
+    if (win) { WS.duel = true; save(); burst(160, ['#ffd76a', '#ff2d87', '#3ff3ff', '#fff']); sfx.mission(); addXP(MIX ? 600 : 300, T.duel_win) }
     box.querySelector('#dOk').onclick = () => { box.classList.add('hide'); uiOpen = false; if (win) { checkMissions(); checkAch() } else startDuel() };
     const no = box.querySelector('#dNo'); if (no) no.onclick = () => { box.classList.add('hide'); uiOpen = false } };
   render();
+}
+
+function showCredits() {
+  const E2 = T.end || {}; const m = $('#menu'); m.classList.remove('hide'); uiOpen = true;
+  const totalFound = Object.keys(SAVE.found).length, l = levelOf(SAVE.xp);
+  m.querySelector('.box').innerHTML = `<h2 style="font-size:40px;background:linear-gradient(90deg,#ffd76a,#ff2d87,#3ff3ff);-webkit-background-clip:text;background-clip:text;color:transparent">${esc(E2.title || 'GAYFOLK')}</h2>
+   <p>${esc(E2.text || '')}</p>
+   <div class="opt"><span>${esc(E2.stars || '')}</span><b>${totalFound}</b></div><div class="opt"><span>${esc(T.lvl)}</span><b>${l} · ${esc(rankOf(l))}</b></div><div class="opt"><span>XP</span><b>${SAVE.xp}</b></div><div class="opt"><span>${esc(T.achievements)}</span><b>${Object.keys(SAVE.ach).length}</b></div>
+   <div style="margin:16px 0;font-size:14px;opacity:.85;line-height:1.7">${(E2.lines || []).map(x => esc(x)).join('<br>')}</div>
+   <div class="stack"><a class="btn main" href="${esc(G.site)}">${esc(E2.site || T.back_site)}</a><button class="btn" id="keep">${esc(E2.keep || T.continue)}</button></div>`;
+  m.querySelector('#keep').onclick = () => { m.classList.add('hide'); uiOpen = false };
+  burst(200, ['#ffd76a', '#ff2d87', '#3ff3ff', '#fff', '#8a5cff']); sfx.level();
 }
 
 function offerTravel() { const m = $('#menu'); m.classList.remove('hide'); uiOpen = true;
@@ -454,10 +543,10 @@ function toggleMenu(force) {
    <div class="opt"><span>${esc(T.sound)}</span><button class="btn" id="mSnd">${esc(SAVE.snd ? T.on : T.off)}</button></div>
    <div class="opt"><span>${esc(T.quality)}</span><button class="btn" id="mQ">${esc(SAVE.q === 'high' ? T.q_high : T.q_low)}</button></div>
    <p style="font-size:13px;opacity:.7">${esc(T.controls)}</p>
-   <div class="stack"><button class="btn main" id="mGo">${esc(T.continue)}</button>${Object.keys(G.worlds).filter(n => +n !== WN && unlocked(+n)).map(n => `<a class="btn" href="?m=${n}">${esc(fmt(G.t.travel, { n }))}</a>`).join('')}<a class="btn" href="${esc(G.site)}">${esc(T.back_site)}</a><button class="btn" id="mReset">${esc(T.reset)}</button></div>`;
+   <div class="stack"><button class="btn main" id="mGo">${esc(T.continue)}</button>${Object.keys(G.worlds).filter(n => +n !== WN && unlocked(+n)).map(n => `<a class="btn" href="?m=${n}">${esc(fmt(G.t.travel, { n }))}</a>`).join('')}${SAVE.w[4] && SAVE.w[4].duel && T.end ? `<button class="btn" id="mCred">${esc(T.end.credits)}</button>` : ''}<a class="btn" href="${esc(G.site)}">${esc(T.back_site)}</a><button class="btn" id="mReset">${esc(T.reset)}</button></div>`;
   m.querySelector('#mSnd').onclick = e => { setSound(!SAVE.snd); e.target.textContent = SAVE.snd ? T.on : T.off };
   m.querySelector('#mQ').onclick = () => { SAVE.q = SAVE.q === 'high' ? 'low' : 'high'; save(); location.reload() };
-  m.querySelector('#mGo').onclick = () => toggleMenu(false);
+  m.querySelector('#mGo').onclick = () => toggleMenu(false); const mc = m.querySelector('#mCred'); if (mc) mc.onclick = showCredits;
   m.querySelector('#mReset').onclick = e => { if (e.target.dataset.c) { localStorage.removeItem(KEY); location.reload() } else { e.target.dataset.c = 1; e.target.textContent = T.reset_q } };
 }
 $('#menuBtn').addEventListener('click', () => toggleMenu());
@@ -472,7 +561,7 @@ function loop() {
   if (RAIN) { RAIN.position.set(P.pos.x, P.pos.y - 5, P.pos.z); RAIN.position.y -= (t * 40) % 1.6; RAIN.material.opacity = Math.max(0, .45 - DAWN_P * .9); RAIN.visible = RAIN.material.opacity > .01 }
   floaters.forEach(f => { f.position.y = f.userData.y + Math.sin(t * .5 + f.userData.p) * 3; f.rotation.y += dt * .1 });
   const g = plaza.getObjectByName('guide'); g.rotation.y += dt; g.position.y = 4.5 + Math.sin(t * 2) * .3;
-  temple.getObjectByName('core').rotation.y += dt * .8; const sw_ = temple.getObjectByName('sweep'); if (sw_) sw_.rotation.y += dt * .6; halo.rotation.z += dt * 2;
+  temple.getObjectByName('core').rotation.y += dt * .8; const sw_ = temple.getObjectByName('sweep'); if (sw_) sw_.rotation.y += dt * .6; if (WN === 4) { temple.children.forEach((o, k) => { if (o.name === 'spot') { o.rotation.z = Math.sin(t * .7 + k) * .5; o.rotation.x = Math.cos(t * .5 + k) * .3 } }) } if (DISCO) { DISCO.rotation.y += dt * .05; DISCO.children.forEach(d => d.rotation.y += dt * .8) } 
   near = null; let nd = 4.2;
   stars.forEach(s => { s.m.rotation.y += dt * (s.found ? .6 : 1.6); s.m.position.y = Math.sin(t * 2 + s.i) * .35; const d = s.g.position.distanceTo(P.pos); if (d < nd) { nd = d; near = s } });
   const pr = $('#prompt'); const showP = near && !uiOpen && !paused && !dlgActive; pr.classList.toggle('hide', !showP);
@@ -485,6 +574,7 @@ function loop() {
   composer.render();
   requestAnimationFrame(loop);
 }
+
 
 
 
