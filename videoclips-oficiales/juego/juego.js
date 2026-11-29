@@ -201,7 +201,7 @@ if (SAVE.q === 'high') composer.setPixelRatio(Math.min(devicePixelRatio, 1.5)); 
 addEventListener('resize', () => { camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight); composer.setSize(innerWidth, innerHeight) });
 
 /* ---------- controles ---------- */
-const keys = {}; let yaw = 0, pitch = .32, dist = 10, paused = true, uiOpen = false;
+const keys = {}; let yaw = Math.PI, pitch = .32, dist = 10, paused = true, uiOpen = false;
 addEventListener('keydown', e => { if (e.target.tagName === 'INPUT') return; keys[e.code] = true;
   if (e.code === 'KeyE' || e.code === 'Enter') { if (dlgActive) nextLine(); else if (near && !uiOpen) openStar(near) }
   if (e.code === 'Escape') { if ($('#panel') && !$('#panel').classList.contains('hide')) closePanel(); else toggleMenu() }
@@ -221,7 +221,7 @@ function moveJoy(e) { const r = joy.getBoundingClientRect(), cx = r.left + r.wid
 $('#jump').addEventListener('pointerdown', e => { e.preventDefault(); keys.Space = true; setTimeout(() => keys.Space = false, 120) });
 
 /* ---------- física del jugador ---------- */
-const P = { pos: new THREE.Vector3(0, H(0, 6) + 1, 6), vel: new THREE.Vector3(), ground: true, face: 0 };
+const P = { pos: new THREE.Vector3(0, H(0, 16) + 1, 16), vel: new THREE.Vector3(), ground: true, face: Math.PI };
 if (SAVE.pos) P.pos.set(SAVE.pos[0], H(SAVE.pos[0], SAVE.pos[1]) + .5, SAVE.pos[1]);
 const tmp = new THREE.Vector3(); let walkT = 0, near = null;
 function updatePlayer(dt) {
@@ -401,7 +401,7 @@ function loop() {
   requestAnimationFrame(loop);
 }
 
-window.GFdbg = { P, stars, openStar: s => openStar(s), startDuel: () => startDuel(), SAVE };
+
 /* ---------- inicio ---------- */
 (async () => {
   try { await loadData() } catch (e) { $('#intro .hint').textContent = T.error; return }
