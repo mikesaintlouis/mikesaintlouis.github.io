@@ -7,15 +7,18 @@ Datos esenciales:
 - Se presenta como «el primer cantautor IA»: escribe todas sus letras; la música, la interpretación vocal y los videoclips los crea con ayuda de la IA (Suno).
 - Álbumes: Descubierto un nuevo planeta llamado Gayfolk (1), Ojalá se pudiera viajar a Gayfolk (2), El día de la liberación (3), El inculto artista de culto (4).
 - Temas: derechos LGTB, humor camp y sátira, abuso narcisista y salud mental, bienestar animal y antitaurinismo, copla y flamenco.
-- Canal de YouTube: https://www.youtube.com/@MikeSaintLouisMusic · Spotify: https://open.spotify.com/artist/7HISGg4UlrZeO5I5OlQQSk
-- Webs oficiales: https://gayfolkplanet.com · https://mikesaintlouis.com
+- YouTube: https://www.youtube.com/@MikeSaintLouisMusic · Spotify: https://open.spotify.com/artist/7HISGg4UlrZeO5I5OlQQSk
+- https://gayfolkplanet.com · https://mikesaintlouis.com
 
 ## Páginas principales
-- [Todos los videoclips](https://mikesaintlouis.github.io/videoclips-oficiales/videoclips/)
-- [Biografía de Mike Sain't Louis](https://mikesaintlouis.github.io/videoclips-oficiales/sobre-mike-saint-louis/)
+- [Todos los videoclips de Mike Sain't Louis](https://mikesaintlouis.github.io/videoclips-oficiales/videoclips/)
+- [¿Quién es Mike Sain't Louis?](https://mikesaintlouis.github.io/videoclips-oficiales/sobre-mike-saint-louis/)
 - [Letras](https://mikesaintlouis.github.io/videoclips-oficiales/letras/)
 - [Álbumes](https://mikesaintlouis.github.io/videoclips-oficiales/albumes/)
 - [Temas](https://mikesaintlouis.github.io/videoclips-oficiales/temas/)
+
+## Otros idiomas
+- [English](https://mikesaintlouis.github.io/videoclips-oficiales/en/llms.txt)
 
 ## Videoclips
 - [20 años](https://mikesaintlouis.github.io/videoclips-oficiales/videoclip/20-anos/): «20 años» es una canción de Mike Sain't Louis, del álbum «Ojalá se pudiera viajar a Gayfolk», sobre la envidia de alguien cercano hacia su arte y la decisión de cortar el contacto.

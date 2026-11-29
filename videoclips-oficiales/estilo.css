@@ -70,3 +70,7 @@ details p{margin:8px 0 0;max-width:66ch}
 footer{border-top:1px solid var(--line);margin-top:56px}
 footer .in{max-width:1240px;margin:auto;padding:28px max(5vw,16px);font-size:15px;color:var(--mute)}
 @media(prefers-reduced-motion:no-preference){.card img,.mosaic img{transition:transform .25s}.card:hover img{transform:translateY(-3px)}}
+
+.langs{position:relative;font-size:15px}.langs summary{cursor:pointer;list-style:none;padding:6px 10px;border:1px solid #ffffff55;border-radius:999px}.langs summary::-webkit-details-marker{display:none}
+.langs[open] div{position:absolute;right:0;top:calc(100% + 6px);background:var(--ink);border:1px solid #ffffff33;border-radius:8px;padding:8px;display:grid;gap:2px;min-width:160px;z-index:9}
+.langs div a{text-decoration:none;padding:6px 10px;border-radius:6px}.langs div a[aria-current]{color:var(--pink)}.langs div a:hover{background:#ffffff14}
