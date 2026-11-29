@@ -18,8 +18,11 @@ Datos esenciales:
 - [Temas](https://mikesaintlouis.github.io/videoclips-oficiales/temas/)
 
 ## Otros idiomas
+- [Deutsch](https://mikesaintlouis.github.io/videoclips-oficiales/de/llms.txt)
 - [English](https://mikesaintlouis.github.io/videoclips-oficiales/en/llms.txt)
+- [Français](https://mikesaintlouis.github.io/videoclips-oficiales/fr/llms.txt)
 - [Italiano](https://mikesaintlouis.github.io/videoclips-oficiales/it/llms.txt)
+- [日本語](https://mikesaintlouis.github.io/videoclips-oficiales/ja/llms.txt)
 - [Português](https://mikesaintlouis.github.io/videoclips-oficiales/pt/llms.txt)
 
 ## Videoclips
