@@ -19,6 +19,7 @@ Datos esenciales:
 
 ## Otros idiomas
 - [English](https://mikesaintlouis.github.io/videoclips-oficiales/en/llms.txt)
+- [Português](https://mikesaintlouis.github.io/videoclips-oficiales/pt/llms.txt)
 
 ## Videoclips
 - [20 años](https://mikesaintlouis.github.io/videoclips-oficiales/videoclip/20-anos/): «20 años» es una canción de Mike Sain't Louis, del álbum «Ojalá se pudiera viajar a Gayfolk», sobre la envidia de alguien cercano hacia su arte y la decisión de cortar el contacto.
