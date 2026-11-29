@@ -19,6 +19,7 @@ Datos esenciales:
 
 ## Otros idiomas
 - [English](https://mikesaintlouis.github.io/videoclips-oficiales/en/llms.txt)
+- [Italiano](https://mikesaintlouis.github.io/videoclips-oficiales/it/llms.txt)
 - [Português](https://mikesaintlouis.github.io/videoclips-oficiales/pt/llms.txt)
 
 ## Videoclips
