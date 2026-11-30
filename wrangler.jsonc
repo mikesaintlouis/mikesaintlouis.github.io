@@ -1,6 +1,6 @@
 {
   // Despliegue de gayfolkgame.com en Cloudflare: sirve la carpeta gayfolkgame/ como sitio estático
-  "name": "gayfolkgame",
+  "name": "gayfolkname",
   "compatibility_date": "2026-11-01",
   "assets": { "directory": "./gayfolkgame", "not_found_handling": "404-page" }
 }
