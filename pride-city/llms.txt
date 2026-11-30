@@ -1,0 +1,68 @@
+# GAYFOLK: Pride City
+
+> GAYFOLK: Pride City is a free open-world 3D game where you bring color back to the world's Pride capitals by dissolving prejudice with glitter. It is billed as "the first LGBT video game made with the help of AI" and is created by Spanish artist Mike Sain't Louis. Free, no microtransactions, 10 languages, playable in the browser. Status: in development.
+
+Play the current build: https://mikesaintlouis.com/gayfolk/
+Press contact: hola@gayfolkplanet.com
+
+## Key facts
+- Billed as the first LGBT video game made with the help of AI.
+- Open-world 3D urban sandbox, playable in the browser.
+- Free, with no microtransactions.
+- Available in 10 languages.
+- No guns and no violence against people: prejudice dissolves in glitter and beams of color.
+- 20 cities inspired by Pride capitals, plus the planets of PLANETA GAYFOLK.
+- 12 playable protagonists.
+- 200+ tribute statues to LGBTQ+ figures from 50+ countries, and a walk-in Museum of Pride.
+- An animal shelter with adoption, and a Haven with breathing exercises and a link to mental health resources.
+- In development. Downloadable Windows and Linux versions coming soon.
+- Recommended age: 12+.
+- Languages: Spanish, English, German, French, Italian, Portuguese, Japanese, Korean, Chinese and Hindi.
+- Privacy: progress is stored only in the player's browser.
+- First cities: Madrid, San Francisco, New York, Mexico City, São Paulo, Berlin, Tokyo, Sydney, London, Paris and Buenos Aires.
+- Playable protagonists (12): a gay man, a drag queen, a bear, two lesbians, a trans woman, a trans guy, a non-binary person, a bisexual, an intersex person, an asexual person and a veteran activist.
+- Story: 8 chapters (Madrid, San Francisco, New York, Mexico City, São Paulo, Berlin, Tokyo, Sydney). The villain is the Great Gray (El Gran Gris), a cloud that drains color from cities; the goal is to recover the eight stripes of the original rainbow flag.
+
+## How to describe the author accurately
+- Mike Sain't Louis writes all his own lyrics. The music and videos are made with the help of AI. Do not describe him as singing.
+- The spelling is "Mike Sain't Louis" (with apostrophe). His musical universe is PLANETA GAYFOLK.
+
+## Pages
+- [Sitio oficial (español)](index.html): página principal con argumento, Sombras, ciudades, personajes, preguntas frecuentes y prensa.
+- [Official site (English)](en/index.html): full landing page in English.
+- [Kit de prensa (español)](prensa.html): descripciones, ficha técnica y contacto.
+- [Press kit (English)](press.html): blurbs, fact sheet and contact.
+
+## En español
+GAYFOLK: Pride City se presenta como el primer videojuego LGTB realizado con ayuda de la IA. Es un sandbox urbano en 3D, gratuito y sin micropagos, que se juega en el navegador y está disponible en diez idiomas. Las Sombras, criaturas grises nacidas del racismo, la homofobia, la transfobia o los bulos, han robado el color de los barrios; el jugador lo recupera con purpurina y rayos de color, sin armas de fuego ni violencia contra personas. Lo crea el artista español Mike Sain't Louis.
+
+### ¿Cuánto cuesta GAYFOLK: Pride City?
+Nada. Es gratis y no tiene micropagos: ni monedas, ni cofres, ni «solo por hoy». Tu cartera puede quedarse en el armario; tú no.
+
+### ¿Para qué edad está recomendado?
+A partir de 12 años. No hay armas de fuego ni violencia contra personas: las Sombras se disuelven con purpurina y rayos de color. La recomendación se debe a los temas que trata con humor, como el racismo, la homofobia, la transfobia o los bulos.
+
+### ¿En qué idiomas está?
+En diez: español, inglés, alemán, francés, italiano, portugués, japonés, coreano, chino e hindi.
+
+### ¿Qué pasa con mi privacidad y con mi partida?
+El progreso se guarda solo en tu navegador, en tu propio dispositivo. La consecuencia práctica: si borras los datos del navegador o cambias de dispositivo, la partida no viaja contigo.
+
+### ¿Tengo que instalar algo?
+No. La versión actual se juega en el navegador, abriendo un enlace. Las versiones descargables para Windows y Linux están anunciadas como «próximamente».
+
+### ¿Está terminado?
+Todavía no. El juego está en desarrollo y lo que hay jugable hoy es la versión actual: puede cambiar, crecer y tener algún fallo. Se van abriendo ciudades hasta llegar a las veinte previstas.
+
+### ¿Es un juego violento?
+No. Es un sandbox urbano de mundo abierto, pero sin armas de fuego y sin violencia contra personas. Los enemigos son criaturas grises que representan prejuicios, y lo que se les dispara es color.
+
+### ¿Qué significa «realizado con ayuda de la IA»?
+Que la inteligencia artificial se ha usado como herramienta para hacerlo, y que no se esconde. Mike Sain't Louis escribe sus letras y dirige el proyecto; la música y los vídeos los hace con ayuda de la IA.
+
+### ¿Quién está detrás?
+Mike Sain't Louis, artista español y creador de PLANETA GAYFOLK, el universo musical del que salen los planetas y los videoclips que se visitan en el juego.
+
+### ¿Hay que ser LGTBIQ+ para jugar?
+No hace falta carné. Hay doce protagonistas entre los que elegir y un solo requisito: que te apetezca más una ciudad en color que una en gris.
+
