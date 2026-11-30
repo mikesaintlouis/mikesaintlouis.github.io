@@ -72,6 +72,14 @@ footer .in{max-width:1240px;margin:auto;padding:28px max(5vw,16px);font-size:15p
 @media(prefers-reduced-motion:no-preference){.card img,.mosaic img{transition:transform .25s}.card:hover img{transform:translateY(-3px)}}
 
 .navgame{color:var(--pink)!important;font-weight:700}
+.sal section{margin-top:clamp(32px,4vw,52px)}.urgent{margin:24px 0;padding:20px 24px;border-radius:16px;background:#fff1f6;border:2px solid var(--pink)}.urgent h2{margin:0 0 6px;font-size:22px}
+.breath{background:linear-gradient(160deg,#f3ecff,#fff1f6);border-radius:20px;padding:24px}.bwrap{display:grid;place-items:center;height:240px}
+.bcirc{width:200px;height:200px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#ffd6f0,#ff6fb5 60%,#8a5cff);color:#1a0b2e;font-weight:700;font-size:18px;text-align:center;padding:20px;transform:scale(.6);transition:transform 4s ease-in-out}
+.bcirc.in{transform:scale(1);transition-duration:4s}.bcirc.out{transform:scale(.6);transition-duration:6s}@media (prefers-reduced-motion:reduce){.bcirc{transition:none!important}}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.tools div{border:1px solid #0000001a;border-radius:14px;padding:16px}.tools h3{margin:0 0 6px;font-size:18px}
+.ticks{padding-left:1.2em;line-height:1.6}.ticks li{margin:6px 0}.ticks.warn li::marker{color:var(--pink)}
+.tblw{overflow-x:auto}.lines{width:100%;border-collapse:collapse}.lines td{padding:10px 8px;border-bottom:1px solid #0000001a;vertical-align:top}.lines td:first-child{font-weight:700;white-space:nowrap}
+.tel{font-weight:700;font-size:18px;white-space:nowrap}.disc{margin-top:36px;font-size:14px;opacity:.8;border-top:1px solid #0000001a;padding-top:14px}
 .gamecta{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 clamp(32px,4vw,52px);padding:22px 26px;border-radius:18px;text-decoration:none;color:#fff;background:radial-gradient(ellipse at 20% 0%,#8a5cff,transparent 60%),radial-gradient(ellipse at 90% 100%,#ff2d87,transparent 55%),#1a0b2e;box-shadow:0 10px 40px rgba(138,92,255,.35)}
 .gamecta b{display:block;font-family:"Archivo Black";font-weight:400;font-size:clamp(22px,3vw,30px);line-height:1.1}.gamecta small{display:block;opacity:.85;margin-top:4px;font-size:16px}.gamecta i{flex:none;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#fff;color:#1a0b2e;font-style:normal;font-size:22px}.gamecta:hover{color:#fff;transform:translateY(-2px)}
 .langs{position:relative;font-size:15px}.langs summary{cursor:pointer;list-style:none;padding:6px 10px;border:1px solid #ffffff55;border-radius:999px}.langs summary::-webkit-details-marker{display:none}

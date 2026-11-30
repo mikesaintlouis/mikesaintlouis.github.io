@@ -77,6 +77,9 @@ const sfx = {
   click() { tone(660, 0, .06, 'square', .08) },
   jump() { tone(330, 0, .12, 'sine', .12); tone(495, .05, .12, 'sine', .1) }
 };
+function step() { if (!AC || !SAVE.snd) return; const n = AC.createBufferSource(), len = AC.sampleRate * .06, buf = AC.createBuffer(1, len, AC.sampleRate), d = buf.getChannelData(0); for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 3);
+  n.buffer = buf; const f = AC.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = WN === 2 ? 1800 : 900; const g = AC.createGain(); g.gain.value = .08; n.connect(f); f.connect(g); g.connect(master); n.start() }
+document.addEventListener('pointerover', e => { if (e.target.closest && e.target.closest('.btn') && AC) tone(1400, 0, .03, 'square', .025) });
 function setSound(on) { SAVE.snd = on; save(); if (master) master.gain.value = on ? .6 : 0 }
 
 /* ---------- datos ---------- */
@@ -382,10 +385,15 @@ mk(new THREE.CylinderGeometry(.33, .33, .1, 16), M.jeans, 0, 0, 0, hips).scale.s
 const halo = new THREE.Object3D();
 const pLight = new THREE.PointLight(0xff8ac2, 2.2, 10, 2); pLight.position.y = 2.2; player.add(pLight);
 player.scale.setScalar(1.12);
+const blob = new THREE.Mesh(new THREE.CircleGeometry(.75, 24).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ map: DOT, color: 0x000000, transparent: true, opacity: .38, depthWrite: false })); scene.add(blob);
+const EYES = []; headG.traverse(o => { if (o.material === M.eye) EYES.push(o) });
 
 // estrellas = videoclips
 const STAR_COL = [0xffd76a, 0xff6fb5, 0x6ff7ff, 0xc39bff];
-const starGeo = new THREE.OctahedronGeometry(1, 0), beamGeo = new THREE.CylinderGeometry(.35, .35, 70, 10, 1, true).translate(0, 35, 0);
+const starGeo = (() => { const sh = new THREE.Shape(); for (let i = 0; i < 10; i++) { const r = i % 2 ? .45 : 1.1, a = i / 10 * Math.PI * 2 + Math.PI / 2; const x = Math.cos(a) * r, y = Math.sin(a) * r; i ? sh.lineTo(x, y) : sh.moveTo(x, y) } sh.closePath();
+  const g = new THREE.ExtrudeGeometry(sh, { depth: .32, bevelEnabled: true, bevelThickness: .14, bevelSize: .1, bevelSegments: 3 }); g.center(); return g })();
+const haloMat = c => new THREE.SpriteMaterial({ map: DOT, color: c, transparent: true, opacity: .55, blending: THREE.AdditiveBlending, depthWrite: false });
+const starGeoOld = null, beamGeo = new THREE.CylinderGeometry(.35, .35, 70, 10, 1, true).translate(0, 35, 0);
 const stars = [];
 function placeStars() {
   let k = 0; const pts = [];
@@ -395,12 +403,13 @@ function placeStars() {
   pts.sort((a, b) => Math.hypot(a[0], a[1]) - Math.hypot(b[0], b[1]));
   CLIPS.forEach((c, i) => { const p = pts[i % pts.length]; const col = STAR_COL[i % 4];
     const g = new THREE.Group(); g.position.set(p[0], p[2] + 2.2, p[1]);
-    const m = new THREE.Mesh(starGeo, new THREE.MeshStandardMaterial({ color: col, emissive: col, emissiveIntensity: 2.2, flatShading: true, metalness: .3, roughness: .2 }));
+    const m = new THREE.Mesh(starGeo, new THREE.MeshStandardMaterial({ color: col, emissive: col, emissiveIntensity: 1.8, metalness: .55, roughness: .18, envMapIntensity: 1.5 })); m.castShadow = true;
+    const hl = new THREE.Sprite(haloMat(col)); hl.scale.setScalar(5.5); g.add(hl); g.userData.halo = hl;
     const b = new THREE.Mesh(beamGeo, new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: .16, blending: THREE.AdditiveBlending, depthWrite: false }));
     g.add(m, b); scene.add(g);
     const s = { c, g, m, b, found: !!SAVE.found[c.s], i }; if (s.found) setFound(s, true); stars.push(s) });
 }
-function setFound(s, quiet) { s.found = true; s.b.visible = false; s.m.material.emissive.setHex(0xffd76a); s.m.material.color.setHex(0xffd76a); s.m.scale.setScalar(.55); s.m.material.emissiveIntensity = .8 }
+function setFound(s, quiet) { s.found = true; s.b.visible = false; if (s.g.userData.halo) { s.g.userData.halo.material.color.setHex(0xffd76a); s.g.userData.halo.material.opacity = .25; s.g.userData.halo.scale.setScalar(2.6) } s.m.material.emissive.setHex(0xffd76a); s.m.material.color.setHex(0xffd76a); s.m.scale.setScalar(.55); s.m.material.emissiveIntensity = .8 }
 
 // polvo luminoso alrededor del jugador
 const dust = (() => { const n = isTouch ? 300 : 700, p = new Float32Array(n * 3); for (let i = 0; i < n; i++) p.set([(Math.random() - .5) * 80, Math.random() * 30, (Math.random() - .5) * 80], i * 3);
@@ -508,17 +517,21 @@ function updatePlayer(dt) {
   camera.position.lerp(tmp, 1 - Math.exp(-8 * dt)); camera.lookAt(P.pos.x, P.pos.y + 2, P.pos.z);
   const fovT = 60 + (RUNNING && P.ground ? 7 : 0) + (P.ground ? 0 : 3); if (Math.abs(camera.fov - fovT) > .05) { camera.fov += (fovT - camera.fov) * Math.min(1, dt * 4); camera.updateProjectionMatrix() }
   if (RUNNING && P.ground && Math.random() < dt * 14) puff(P.pos, 2);
+  { const ph = Math.sin(walkT) > 0; if (P.ground && Math.hypot(P.vel.x, P.vel.z) > 2 && ph !== updatePlayer.ph) { step() } updatePlayer.ph = ph }
   sun.position.set(P.pos.x + 60, P.pos.y + 120, P.pos.z + 30); sun.target.position.copy(P.pos);
   dust.position.set(P.pos.x, 0, P.pos.z);
+  { const gh2 = Math.max(H(P.pos.x, P.pos.z), -.2); blob.position.set(P.pos.x, gh2 + .04, P.pos.z); const hgt = P.pos.y - gh2; blob.scale.setScalar(Math.max(.4, 1 - hgt * .12)); blob.material.opacity = Math.max(.1, .38 - hgt * .04) }
+  { const bt = performance.now() % 4200; EYES.forEach(e => e.scale.y = bt < 120 ? .15 : 1) }
 }
 
 /* ---------- HUD ---------- */
 const R = 21, C = 2 * Math.PI * R;
+let lastFound = -1;
 function hud() {
   const l = levelOf(SAVE.xp), a = xpFor(l), b = xpFor(l + 1), p = (SAVE.xp - a) / (b - a);
   $('#lv').textContent = l; $('#ringp').style.strokeDashoffset = C * (1 - p);
   $('#rank').textContent = rankOf(l); $('#xpt').textContent = fmt(T.next_level, { n: b - SAVE.xp });
-  const f = stars.filter(s => s.found).length; $('#starsN').textContent = `${f} / ${stars.length}`;
+  const f = stars.filter(s => s.found).length; $('#starsN').textContent = `${f} / ${stars.length}`; if (lastFound >= 0 && f > lastFound) { const el = $('#stars'); el.classList.remove('pop'); void el.offsetWidth; el.classList.add('pop') } lastFound = f;
   const ms = MISSIONS[WS.mission]; $('#mission').classList.toggle('hide', !ms || paused);
   if (ms) { $('#mtitle').textContent = fmt(T.mission_n, { n: WS.mission + 1, m: MISSIONS.length }); $('#mtext').textContent = ms.text() }
 }
@@ -599,8 +612,12 @@ function flash() { const f = $('#fade'); if (!f) return; f.style.transition = 'n
 function closePanel() { const pn = $('#panel'); pn.classList.add('hide'); pn.innerHTML = ''; uiOpen = false; openS = null; if (pad) pad.gain.value = .07 }
 
 /* ---------- duelo de versos ---------- */
+const EMBLEM = { 1: '<svg viewBox="0 0 64 64"><rect x="14" y="28" width="36" height="28" rx="6" fill="#ffd76a"/><path d="M22 28v-8a10 10 0 0 1 20 0v8" fill="none" stroke="#ffd76a" stroke-width="6"/><circle cx="32" cy="41" r="4" fill="#1a0b2e"/><rect x="30" y="42" width="4" height="8" fill="#1a0b2e"/></svg>',
+  2: '<svg viewBox="0 0 64 64"><path d="M4 32s10-18 28-18 28 18 28 18-10 18-28 18S4 32 4 32z" fill="#3ff3ff"/><circle cx="32" cy="32" r="11" fill="#1a0b2e"/><path d="M28 26l10 6-10 6z" fill="#3ff3ff"/></svg>',
+  3: '<svg viewBox="0 0 64 64"><ellipse cx="32" cy="28" rx="18" ry="22" fill="#dfe6ff" stroke="#ffb36b" stroke-width="5"/><path d="M24 20q6-6 12 0" stroke="#fff" stroke-width="3" fill="none"/><rect x="29" y="50" width="6" height="10" fill="#ffb36b"/></svg>',
+  4: '<svg viewBox="0 0 64 64"><path d="M8 46l6-26 12 12 6-18 6 18 12-12 6 26z" fill="#ffd23f" stroke="#1b1b2f" stroke-width="3"/><rect x="8" y="46" width="48" height="8" rx="2" fill="#ff2d87"/></svg>' };
 async function startDuel() {
-  uiOpen = true; await loadLyrics();
+  uiOpen = true; await loadLyrics(); card(T.boss_k || '★', T.boss, 2000); await new Promise(r => setTimeout(r, 2300));
   const MIX = WV.boss === 'mix', ROUNDS = MIX ? 9 : 7, NEED = MIX ? 6 : 5;
   const has = { verse: c => c.q && c.q.length, next: c => c.n && c.n.length, frame: () => true };
   const qs = [], used = new Set();
@@ -620,7 +637,7 @@ async function startDuel() {
     else { opts = [c]; while (opts.length < 4) { const o = CLIPS[Math.floor(Math.random() * CLIPS.length)]; if (!opts.includes(o)) opts.push(o) } }
     opts.sort(() => Math.random() - .5);
     const ask = mode === 'verse' ? (T.ask_verse || T.which_song) : mode === 'frame' ? (T.ask_frame || T.which_song) : (T.ask_next || T.which_song);
-    box.querySelector('.box').innerHTML = `<div class="boss"><div class="bav"></div><div style="flex:1"><b>${esc(T.boss)}</b><div class="bar"><i style="width:${(1 - hits / NEED) * 100}%"></i></div></div><div class="hearts">${'♥'.repeat(lives)}${'♡'.repeat(3 - lives)}</div></div>
+    box.querySelector('.box').innerHTML = `<div class="boss"><div class="bav">${EMBLEM[WN] || ""}</div><div style="flex:1"><b>${esc(T.boss)}</b><div class="bar"><i style="width:${(1 - hits / NEED) * 100}%"></i></div></div><div class="hearts">${'♥'.repeat(lives)}${'♡'.repeat(3 - lives)}</div></div>
       <div style="font-size:13px;opacity:.75">${esc(fmt(T.duel_round, { n: i + 1, m: qs.length }))} · ${esc(ask)}</div>${mode !== 'frame' ? `<blockquote>${esc(verse)}</blockquote>` : `<div style="margin:14px 0;border-radius:12px;overflow:hidden;aspect-ratio:16/9;background:#000"><img id="fr" src="https://i.ytimg.com/vi/${encodeURIComponent(c.i)}/hqdefault.jpg" alt="" style="width:100%;height:100%;object-fit:cover;filter:blur(26px) saturate(1.4);transform:scale(1.15);transition:filter .2s linear"></div>`}<div class="timer"><i style="width:100%"></i></div>
       <div class="ans">${opts.map(o => `<button class="btn" data-s="${esc(o.s)}">${esc(o.t)}</button>`).join('')}</div>`;
     const bar = box.querySelector('.timer i'); const t0 = performance.now(), DUR = 14000;
@@ -664,19 +681,32 @@ function toggleMenu(force) {
    <div class="opt"><span>${esc(T.sound)}</span><button class="btn" id="mSnd">${esc(SAVE.snd ? T.on : T.off)}</button></div>
    <div class="opt"><span>${esc(T.quality)}</span><button class="btn" id="mQ">${esc(SAVE.q === 'high' ? T.q_high : T.q_low)}</button></div>
    <p style="font-size:13px;opacity:.7">${esc(T.controls)}</p>
-   <div class="stack"><button class="btn main" id="mGo">${esc(T.continue)}</button>${Object.keys(G.worlds).filter(n => +n !== WN && unlocked(+n)).map(n => `<a class="btn" href="?m=${n}">${esc(fmt(G.t.travel, { n }))}</a>`).join('')}${SAVE.w[4] && SAVE.w[4].duel && T.end ? `<button class="btn" id="mCred">${esc(T.end.credits)}</button>` : ''}<a class="btn" href="${esc(G.site)}">${esc(T.back_site)}</a><button class="btn" id="mReset">${esc(T.reset)}</button></div>`;
+   <div class="stack"><button class="btn main" id="mGo">${esc(T.continue)}</button>${Object.keys(G.worlds).filter(n => +n !== WN && unlocked(+n)).map(n => `<a class="btn" href="?m=${n}">${esc(fmt(G.t.travel, { n }))}</a>`).join('')}${G.sal ? `<button class="btn" id="mSal">🫧 ${esc(G.sal.game_btn)}</button>` : ''}${SAVE.w[4] && SAVE.w[4].duel && T.end ? `<button class="btn" id="mCred">${esc(T.end.credits)}</button>` : ''}<a class="btn" href="${esc(G.site)}">${esc(T.back_site)}</a><button class="btn" id="mReset">${esc(T.reset)}</button></div>`;
   m.querySelector('#mSnd').onclick = e => { setSound(!SAVE.snd); e.target.textContent = SAVE.snd ? T.on : T.off };
   m.querySelector('#mQ').onclick = () => { SAVE.q = SAVE.q === 'high' ? 'low' : 'high'; save(); location.reload() };
-  m.querySelector('#mGo').onclick = () => toggleMenu(false); const mc = m.querySelector('#mCred'); if (mc) mc.onclick = showCredits;
+  m.querySelector('#mGo').onclick = () => toggleMenu(false); const mc = m.querySelector('#mCred'); if (mc) mc.onclick = showCredits; const ms = m.querySelector('#mSal'); if (ms) ms.onclick = showRefugio;
   m.querySelector('#mReset').onclick = e => { if (e.target.dataset.c) { localStorage.removeItem(KEY); location.reload() } else { e.target.dataset.c = 1; e.target.textContent = T.reset_q } };
 }
 $('#menuBtn').addEventListener('click', () => toggleMenu());
+/* ---------- refugio: respiración guiada ---------- */
+function showRefugio() {
+  const S = G.sal; toggleMenu(false); uiOpen = true;
+  let o = document.getElementById('refugio');
+  if (!o) { o = document.createElement('div'); o.id = 'refugio'; document.body.appendChild(o) }
+  o.innerHTML = `<div class="rbox"><h2>${esc(S.game_title)}</h2><p>${esc(S.game_intro)}</p><div class="rc"><span></span></div><p class="rl"></p><div class="stack"><a class="btn" href="${esc(S.url)}" target="_blank" rel="noopener">${esc(S.game_link)}</a><button class="btn main" id="rClose">${esc(S.game_close)}</button></div></div>`;
+  o.classList.remove('hide');
+  const c = o.querySelector('.rc'), l = o.querySelector('.rl'); let n = 0, tm = null;
+  const cyc = () => { if (n++ >= 6) { c.className = 'rc'; l.textContent = S.breath_done; return } c.className = 'rc in'; l.textContent = S.breath_in; tm = setTimeout(() => { c.className = 'rc out'; l.textContent = S.breath_out; tm = setTimeout(cyc, 6000) }, 4000) };
+  setTimeout(cyc, 300);
+  o.querySelector('#rClose').onclick = () => { clearTimeout(tm); o.classList.add('hide'); uiOpen = !$('#panel').classList.contains('hide') };
+}
 
 /* ---------- bucle ---------- */
 const clock = new THREE.Clock(); let mmT = 0, saveT = 0;
 function loop() {
   const dt = Math.min(clock.getDelta(), .05), t = clock.elapsedTime;
   updatePlayer(dt);
+  if (paused && !$('#intro').classList.contains('hide')) { const a = t * .06; camera.position.set(Math.sin(a) * 46, H(Math.sin(a) * 46, Math.cos(a) * 46) + 16, Math.cos(a) * 46); camera.lookAt(0, 6, 0) }
   sky.material.uniforms.t.value = t; bigPlanet.rotation.y += dt * .02;
   if (WV.dawn && stars.length) { const target = found() / stars.length; DAWN_P = DAWN_P < 0 ? target : DAWN_P + (target - DAWN_P) * Math.min(1, dt * .8); applyDawn(DAWN_P) }
   if (RAIN) { RAIN.position.set(P.pos.x, P.pos.y - 5, P.pos.z); RAIN.position.y -= (t * 40) % 1.6; RAIN.material.opacity = Math.max(0, .45 - DAWN_P * .9); RAIN.visible = RAIN.material.opacity > .01 }
@@ -684,7 +714,7 @@ function loop() {
   const g = plaza.getObjectByName('guide'); g.rotation.y += dt; g.position.y = 4.5 + Math.sin(t * 2) * .3;
   temple.getObjectByName('core').rotation.y += dt * .8; const sw_ = temple.getObjectByName('sweep'); if (sw_) sw_.rotation.y += dt * .6; if (WN === 4) { temple.children.forEach((o, k) => { if (o.name === 'spot') { o.rotation.z = Math.sin(t * .7 + k) * .5; o.rotation.x = Math.cos(t * .5 + k) * .3 } }) } if (DISCO) { DISCO.rotation.y += dt * .05; DISCO.children.forEach(d => d.rotation.y += dt * .8) } 
   near = null; let nd = 4.2;
-  stars.forEach(s => { s.m.rotation.y += dt * (s.found ? .6 : 1.6); s.m.position.y = Math.sin(t * 2 + s.i) * .35; const d = s.g.position.distanceTo(P.pos); if (d < nd) { nd = d; near = s } });
+  stars.forEach(s => { s.m.rotation.y += dt * (s.found ? .6 : 1.6); s.m.position.y = Math.sin(t * 2 + s.i) * .35; if (s.g.userData.halo && !s.found) { s.g.userData.halo.position.y = s.m.position.y; s.g.userData.halo.material.opacity = .45 + Math.sin(t * 3 + s.i) * .15 } const d = s.g.position.distanceTo(P.pos); if (d < nd) { nd = d; near = s } });
   { let best = null, bd = 1e9; for (const s of stars) { if (s.found) continue; const d = Math.hypot(s.g.position.x - P.pos.x, s.g.position.z - P.pos.z); if (d < bd) { bd = d; best = s } }
     const gd = $('#guide'); if (gd) { gd.classList.toggle('hide', !best || paused); if (best) { const dx = best.g.position.x - P.pos.x, dz = best.g.position.z - P.pos.z, fs = Math.sin(yaw), fc = Math.cos(yaw);
       const th = Math.atan2(-dx * fc + dz * fs, dx * fs + dz * fc); gd.querySelector('i').style.transform = `rotate(${th}rad)`; gd.querySelector('b').textContent = Math.round(bd) + ' m' } }
@@ -719,8 +749,11 @@ function loop() {
   camera.position.set(30, 30, 60); camera.lookAt(0, 5, 0); composer.render();
   hud(); requestAnimationFrame(loop);
 })();
+function cine(on) { document.body.classList.toggle('cine', on) }
+function card(k, title, ms = 2600) { const c = $('#card'); if (!c) return; c.querySelector('small').textContent = k; c.querySelector('b').textContent = title; c.classList.remove('hide'); c.classList.remove('out'); cine(true); sfx.mission();
+  setTimeout(() => { c.classList.add('out'); cine(false) }, ms); setTimeout(() => c.classList.add('hide'), ms + 800) }
 $('#play').addEventListener('click', () => {
   audioInit(); setSound(SAVE.snd); $('#intro').classList.add('out'); setTimeout(() => $('#intro').classList.add('hide'), 900);
-  paused = false; $('#hud').classList.remove('hide'); hud();
+  paused = false; $('#hud').classList.remove('hide'); hud(); { const wt = String(T.world || '').split(' · '); setTimeout(() => card(wt[0] || '', wt[1] || wt[0] || ''), 500) }
   if (!WS.intro) { WS.intro = true; save(); setTimeout(() => say(T.s1), 900) }
 });
