@@ -1,8 +1,0 @@
-{
-  "nombre": "Museo del Orgullo",
-  "pais": "Planeta Gayfolk",
-  "lema": "Nadie nos regaló nada: aquí se cuenta cómo lo conseguimos",
-  "intro": "Un museo al aire libre, sin puertas ni taquillas, que recorre en ocho salas la historia del Orgullo y del movimiento LGTBIQ+ en todo el mundo. Sus pabellones rodean un patio con las ocho franjas de la bandera que Gilbert Baker estrenó en San Francisco el 25 de junio de 1978.",
-  "barrios": { "jardines": "Jardines del Museo" },
-  "landmarks": { "museo": { "n": "Museo del Orgullo", "d": "Ocho pabellones abiertos, un arco arcoíris, el jardín de la memoria y un anfiteatro para pasear por la historia LGTBIQ+ pieza a pieza." } }
-}
