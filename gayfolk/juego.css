@@ -83,3 +83,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 #fade{position:fixed;inset:0;z-index:40;background:#fff;opacity:0;pointer-events:none;transition:opacity .5s}
 @media (max-width:640px){#mm{width:104px;height:104px}#mission{top:calc(max(14px,env(safe-area-inset-top)) + 70px);font-size:13px}#stars{top:auto;bottom:max(176px,calc(env(safe-area-inset-bottom) + 170px));left:24px;transform:none;font-size:15px;padding:6px 12px}#panel{top:auto;right:8px;left:8px;bottom:8px;width:auto;max-height:78vh}#hud .tl .who{display:none}#dlg{padding-left:80px}#dlg .av{width:48px;height:48px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+#guide{position:absolute;top:calc(max(14px,env(safe-area-inset-top)) + 58px);left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:8px;padding:6px 14px;font-weight:700;font-size:14px}
+#guide i{display:block;width:22px;height:22px;background:conic-gradient(from -20deg at 50% 70%,transparent 0 0);position:relative;transition:transform .15s}
+#guide i::before{content:"";position:absolute;inset:0;clip-path:polygon(50% 0,100% 100%,50% 75%,0 100%);background:linear-gradient(#3ff3ff,#ff2d87)}
+#intro .hint{transition:opacity .3s}
+@media (max-width:640px){#guide{top:auto;bottom:max(176px,calc(env(safe-area-inset-bottom) + 170px));left:auto;right:16px;transform:none}}
