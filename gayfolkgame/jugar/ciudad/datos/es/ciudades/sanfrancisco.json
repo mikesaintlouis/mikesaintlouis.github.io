@@ -1,0 +1,24 @@
+{
+  "nombre": "San Francisco",
+  "pais": "Estados Unidos",
+  "lema": "Donde ondeó el primer arcoíris",
+  "intro": "En San Francisco ondeó por primera vez la bandera arcoíris, cosida por Gilbert Baker para el desfile del Día de la Libertad Gay del 25 de junio de 1978. Un año antes, en 1977, Harvey Milk, vecino y comerciante de The Castro, había ganado un puesto en la Junta de Supervisores como uno de los primeros cargos públicos abiertamente gays del país; su asesinato en 1978 lo convirtió en símbolo del movimiento.",
+  "barrios": {
+    "marina": "Marina y Presidio",
+    "northbeach": "North Beach y el Muelle",
+    "haight": "Haight y Alamo Square",
+    "downtown": "Distrito Financiero",
+    "castro": "The Castro",
+    "mission": "Mission"
+  },
+  "landmarks": {
+    "plaza_milk": { "n": "Harvey Milk Plaza", "d": "Plaza de entrada a The Castro dedicada a Harvey Milk en 1985; su mástil con la bandera arcoíris gigante se levantó en 1997, a los veinte años de su elección." },
+    "cine_castro": { "n": "Cine del Castro", "d": "Palacio del cine abierto en 1922, con fachada de aire barroco español, marquesina y rótulo vertical de neón, punto de encuentro del barrio y sede de festivales de cine LGTBIQ+." },
+    "damas_pintadas": { "n": "Damas Pintadas", "d": "Hilera de casas victorianas de madera pintadas de colores frente al parque de Alamo Square, la postal más repetida de la ciudad." },
+    "puente_rojo": { "n": "Puente Rojo de la Bahía", "d": "Gran puente colgante de dos torres art déco pintado de naranja rojizo, abierto en 1937 sobre la entrada de la bahía." },
+    "piramide": { "n": "Pirámide del Distrito Financiero", "d": "Rascacielos blanco en forma de aguja piramidal terminado en 1972, el perfil más reconocible del centro." },
+    "torre_colina": { "n": "Torre de la Colina", "d": "Torre cilíndrica de hormigón estriado levantada en 1933 en lo alto de Telegraph Hill, mirador sobre la bahía y hogar de una bandada de loros." },
+    "tranvia_glorieta": { "n": "Glorieta del Tranvía de Cable", "d": "Plataforma giratoria de madera donde se da la vuelta a mano a los tranvías de cable, que suben las cuestas de la ciudad desde 1873." },
+    "muelle_leones": { "n": "Muelle de los Leones Marinos", "d": "Muelle de madera con tiendas y tiovivo en cuyos pantalanes flotantes se instaló una colonia de leones marinos a finales de 1989." }
+  }
+}

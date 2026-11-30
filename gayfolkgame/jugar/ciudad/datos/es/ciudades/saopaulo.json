@@ -1,0 +1,24 @@
+{
+  "nombre": "São Paulo",
+  "pais": "Brasil",
+  "lema": "La avenida más larga del arcoíris",
+  "intro": "La primera Parada del Orgullo de São Paulo reunió a unas 2.000 personas en la Avenida Paulista el 28 de junio de 1997; en 2006 el Libro Guinness la reconoció como la mayor marcha del Orgullo del mundo, con 2,5 millones de asistentes. El Largo do Arouche, la plaza de las floristerías del barrio de República, es punto de encuentro de la comunidad LGTBIQ+ desde los años cuarenta.",
+  "barrios": {
+    "vilamadalena": "Vila Madalena",
+    "republica": "República y Arouche",
+    "centro": "Centro Histórico",
+    "paulista": "Avenida Paulista",
+    "ibirapuera": "Ibirapuera",
+    "brooklin": "Brooklin y la Marginal"
+  },
+  "landmarks": {
+    "largo_arouche": { "n": "Largo do Arouche", "d": "Plaza del mercado de flores y corazón de la vida LGTBIQ+ paulistana desde los años cuarenta, donde en 2015 se izaron siete banderas del Orgullo." },
+    "museo_suspendido": { "n": "Museo Suspendido", "d": "Caja de vidrio colgada de dos pórticos rojos sobre un vano libre de 74 metros, inaugurada en 1968 en la avenida por la que desfila la Parada del Orgullo." },
+    "edificio_ola": { "n": "Edificio de la Ola", "d": "Enorme bloque de viviendas en forma de S con lamas horizontales, terminado en 1966 y convertido en el icono moderno del centro." },
+    "catedral_palmeras": { "n": "Catedral de las Palmeras", "d": "Catedral neogótica de granito con agujas y cúpula de cobre verde, inaugurada en 1954 frente a una plaza de palmeras imperiales que marca el punto cero de la ciudad." },
+    "teatro_municipal": { "n": "Teatro Municipal", "d": "Teatro de ópera inaugurado en 1911 que acogió en 1922 la Semana de Arte Moderno, punto de partida de la vanguardia brasileña." },
+    "torre_faro": { "n": "Torre del Faro", "d": "Rascacielos blanco escalonado de estilo art déco, abierto en 1947, con un mirador sobre el mar de edificios del centro." },
+    "puente_x": { "n": "Puente de la X", "d": "Puente atirantado de 2008 cuyos dos tableros curvos cuelgan de un único mástil en forma de X de 138 metros sobre el río Pinheiros." },
+    "parque_lago": { "n": "Parque del Lago", "d": "Gran parque urbano abierto en 1954, con lago, marquesina sinuosa y pabellones blancos modernistas, pulmón verde y lugar de paseo de toda la ciudad." }
+  }
+}

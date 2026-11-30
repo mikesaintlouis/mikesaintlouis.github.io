@@ -1,0 +1,24 @@
+{
+  "nombre": "Tokio",
+  "pais": "Japón",
+  "lema": "Bajo el neón y los cerezos, cabemos todes",
+  "intro": "En apenas cinco manzanas de Shinjuku Ni-chōme se aprietan unos 300 bares diminutos, la mayor concentración de locales gays del mundo, y por las calles de Tokio desfiló en 1994 la primera marcha del Orgullo de Japón. En noviembre de 2015 el distrito de Shibuya entregó los primeros certificados de pareja del país a personas del mismo sexo, y desde el 1 de noviembre de 2022 todo Tokio reconoce esas uniones con su propio sistema de parejas.",
+  "barrios": {
+    "shinjuku": "Shinjuku",
+    "asakusa": "Asakusa",
+    "harajuku": "Harajuku y Shibuya",
+    "nichome": "Shinjuku Ni-chōme",
+    "minato": "Minato",
+    "bahia": "Odaiba y la bahía"
+  },
+  "landmarks": {
+    "callejon": { "n": "Callejones de Ni-chōme", "d": "Un laberinto de bares de seis taburetes, farolillos rojos y rótulos verticales de neón: el corazón de la vida LGTBIQ+ de Tokio, que floreció aquí a partir de los años cincuenta." },
+    "cruce": { "n": "Cruce de Shibuya", "d": "El paso de peatones más famoso del mundo, rodeado de pantallas gigantes y vigilado por la estatua del perro fiel, en el distrito que en 2015 expidió los primeros certificados de pareja de Japón." },
+    "torre": { "n": "Torre de Tokio", "d": "La torre de celosía roja y blanca de 333 metros, levantada en 1958, que cada noche se enciende en naranja sobre los tejados de Minato." },
+    "templo": { "n": "Templo Sensō-ji", "d": "El templo más antiguo de Tokio, en Asakusa: la puerta del gran farol rojo, la calle de puestos, el salón principal y la pagoda de cinco pisos." },
+    "torii": { "n": "Gran torii de Meiji Jingū", "d": "La enorme puerta de ciprés con crisantemos dorados que da paso al santuario consagrado en 1920, en un bosque plantado en pleno centro, junto al muro de barriles de sake." },
+    "jardin": { "n": "Jardín Shinjuku Gyoen", "d": "El antiguo jardín imperial, abierto al público en 1949 y pegado a Ni-chōme, donde cada primavera media ciudad merienda bajo los cerezos junto al estanque." },
+    "ayuntamiento": { "n": "Ayuntamiento de Tokio", "d": "Las torres gemelas de 243 metros que Kenzō Tange proyectó para el gobierno metropolitano, sede de la administración que en 2022 puso en marcha el sistema de parejas de Tokio." },
+    "escenario": { "n": "Parque Yoyogi", "d": "La explanada donde el festival del Orgullo de Tokio monta su escenario y sus casetas, punto de llegada de una marcha que hoy reúne a miles de personas." }
+  }
+}

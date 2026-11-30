@@ -1,0 +1,24 @@
+{
+  "nombre": "Nueva York",
+  "pais": "Estados Unidos",
+  "lema": "Donde el Orgullo aprendió a caminar",
+  "intro": "La madrugada del 28 de junio de 1969, una redada policial en el Stonewall Inn, un bar de Christopher Street, desató varias noches de revuelta que cambiaron para siempre la lucha LGTBIQ+. Un año después, el 28 de junio de 1970, la primera marcha del Christopher Street Liberation Day subió desde Greenwich Village hasta Central Park, y de ella nacen los Orgullos de medio mundo.",
+  "barrios": {
+    "midtown": "Midtown",
+    "chelsea": "Chelsea",
+    "flatiron": "Flatiron y Gramercy",
+    "village": "Greenwich Village",
+    "eastvillage": "East Village",
+    "downtown": "Bajo Manhattan"
+  },
+  "landmarks": {
+    "stonewall": { "n": "Stonewall Inn y Christopher Park", "d": "El bar de ladrillo donde estalló la revuelta de 1969 y, enfrente, el jardín con las cuatro figuras blancas de «Gay Liberation» de George Segal; desde 2016 forman el primer monumento nacional de Estados Unidos dedicado a la historia LGTBIQ+." },
+    "arco": { "n": "Arco de Washington Square", "d": "El arco de mármol de 1892 y la gran fuente circular presiden la plaza de los músicos, ajedrecistas y estudiantes del Village, punto de encuentro de marchas y protestas." },
+    "artdeco": { "n": "Las agujas art déco", "d": "La torre de corona de acero con arcos y gárgolas (1930) y el gigante de piedra caliza de 1931, que cada junio enciende su remate con los colores del arcoíris." },
+    "cuna": { "n": "El edificio en cuña", "d": "El rascacielos triangular de 1902 que corta como una proa el cruce de Broadway con la Quinta Avenida, uno de los edificios más fotografiados de la ciudad." },
+    "puente": { "n": "Puente de Brooklyn", "d": "El puente colgante de 1883, con sus dos torres de granito de arcos apuntados, su telaraña de cables y la pasarela de madera para cruzar a pie sobre el East River." },
+    "libertad": { "n": "Estatua de la Libertad", "d": "La dama de cobre verde que desde 1886 levanta su antorcha sobre un fuerte en estrella a la entrada del puerto, símbolo de acogida para quienes llegan buscando ser libres." },
+    "pantallas": { "n": "Times Square", "d": "La plaza de las pantallas gigantes, las gradas rojas y la bola que baja cada Nochevieja desde 1907: el cruce más luminoso del mundo." },
+    "muelles": { "n": "Muelles de Christopher Street", "d": "Los viejos muelles del Hudson, refugio y lugar de encuentro de la comunidad LGTBIQ+ durante décadas, convertidos desde 2003 en un parque con pradera, tablones de madera y vistas al río." }
+  }
+}

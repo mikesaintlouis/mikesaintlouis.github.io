@@ -1,0 +1,755 @@
+{
+  "nombre": "Museo del Orgullo",
+  "lema": "Nadie nos regaló nada: aquí se cuenta cómo lo conseguimos",
+  "intro": "Ocho salas abiertas al cielo recorren, de la Antigüedad a hoy, la historia de las personas LGTBIQ+ y de quienes pelearon por su libertad. Pasea sin prisa, acércate a cada pieza y descubre que el Orgullo no nació como una fiesta, sino como una respuesta.",
+  "salas": [
+    {
+      "id": "sala1",
+      "titulo": "Antes de que tuviera nombre",
+      "periodo": "De la Antigüedad al siglo XIX",
+      "intro": "Mucho antes de que existieran las palabras «homosexual» o «trans», hubo amores entre personas del mismo sexo y vidas que no cabían en dos casillas. Esta sala reúne huellas de cuatro continentes y de Oceanía que lo demuestran.",
+      "piezas": [
+        {
+          "id": "sala1-01",
+          "anio": "c. 2400 a. C.",
+          "lugar": "Saqqara, Egipto",
+          "titulo": "Nianjjnum y Jnumhotep, nariz con nariz",
+          "texto": "Compartían oficio, jefes de los manicuros del palacio real, y compartieron también tumba. En sus paredes aparecen abrazados, cogidos de la mano y rozándose la nariz, el gesto con el que el arte egipcio pintaba el beso de los matrimonios. Hay quien ve en ellos a dos hermanos, quizá gemelos, y quien ve a la primera pareja de hombres de la que queda constancia. La piedra guarda el abrazo y calla el resto.",
+          "dato": "El egiptólogo Ahmed Moussa encontró la tumba en 1964 y dentro no había restos humanos.",
+          "pregunta": { "q": "¿Qué cargo compartían Nianjjnum y Jnumhotep en palacio?", "opciones": ["Escribas del templo", "Jefes de los manicuros del rey", "Generales del ejército"], "ok": 1 }
+        },
+        {
+          "id": "sala1-02",
+          "anio": "c. 630–570 a. C.",
+          "lugar": "Lesbos, Grecia",
+          "titulo": "Safo, la décima musa",
+          "texto": "Escribió unos diez mil versos para ser cantados con la lira, muchos de ellos sobre el deseo y la añoranza entre mujeres. El tiempo fue cruel con su obra: apenas nos quedan unos 650 versos y un solo poema entero, el «Himno a Afrodita». Aun así su voz llegó tan lejos que de su nombre viene «sáfico» y de su isla, «lesbiana». Los antiguos la llamaron la décima musa.",
+          "dato": "Todavía aparecen versos suyos: en 2014 se publicaron fragmentos de papiro con poemas desconocidos.",
+          "pregunta": { "q": "¿Cuántos poemas completos de Safo se conservan?", "opciones": ["Uno solo", "Unos cincuenta", "Ninguno"], "ok": 0 }
+        },
+        {
+          "id": "sala1-03",
+          "anio": "130 d. C.",
+          "lugar": "Río Nilo, Egipto romano",
+          "titulo": "Adriano y Antínoo",
+          "texto": "Antínoo, un joven de Bitinia, acompañaba al emperador Adriano en sus viajes cuando murió en las aguas del Nilo; nunca se supo bien cómo. El dolor de Adriano no fue discreto: lo declaró dios, fundó junto al río la ciudad de Antinoópolis y llenó el Imperio de estatuas con su rostro. Pocas veces el duelo de un hombre por otro ha quedado tan a la vista de todo el mundo.",
+          "dato": "Se calcula que se esculpieron unas dos mil estatuas de Antínoo; hoy sobreviven más de cien.",
+          "pregunta": { "q": "¿Qué fundó Adriano junto al lugar donde murió Antínoo?", "opciones": ["Un puerto militar", "Una ciudad con su nombre", "Una biblioteca"], "ok": 1 }
+        },
+        {
+          "id": "sala1-04",
+          "anio": "1587",
+          "lugar": "Toledo, España",
+          "titulo": "Eleno de Céspedes ante la Inquisición",
+          "texto": "Nació hacia 1545 en Alhama de Granada, hija de una esclava, y la bautizaron Elena. De adulto vivió como Eleno: fue soldado, sastre y cirujano, y en 1586 se casó con María del Caño en Yepes. Un año después lo denunciaron y el tribunal de Toledo lo examinó sin saber dónde encajarlo. Lo condenaron por bigamia a doscientos azotes y a diez años cuidando enfermos en un hospital.",
+          "dato": "Su proceso inquisitorial se conserva y es uno de los documentos más antiguos de España sobre una vida fuera del género asignado.",
+          "pregunta": { "q": "¿Qué oficio llegó a ejercer Eleno de Céspedes?", "opciones": ["Notario", "Cirujano", "Impresor"], "ok": 1 }
+        },
+        {
+          "id": "sala1-05",
+          "anio": "1886",
+          "lugar": "Pueblo zuñi, Nuevo México, EE. UU.",
+          "titulo": "We'wha y las personas dos espíritus",
+          "texto": "Entre los zuñis, We'wha era «lhamana»: una persona que reunía tareas de hombres y de mujeres y a la que su pueblo respetaba por ello. Fue una ceramista y tejedora admirada, y en 1886 viajó a Washington, donde conoció al presidente Grover Cleveland. Muchas naciones indígenas de Norteamérica tenían figuras parecidas. Desde 1990 sus herederas y herederos se nombran con una expresión común: dos espíritus.",
+          "dato": "«Dos espíritus» se adoptó en un encuentro indígena celebrado en Winnipeg (Canadá) y traduce una expresión ojibwa.",
+          "pregunta": { "q": "¿En qué artes destacó We'wha?", "opciones": ["Cerámica y tejido", "Orfebrería", "Pintura al óleo"], "ok": 0 }
+        },
+        {
+          "id": "sala1-06",
+          "anio": "Tradición viva",
+          "lugar": "Juchitán, Oaxaca, México",
+          "titulo": "Las muxes del Istmo",
+          "texto": "En el Istmo de Tehuantepec, el pueblo zapoteca reconoce desde hace generaciones a las muxes: personas nacidas varones que asumen papeles femeninos en la familia, el trabajo y la fiesta. Bordan, comercian, cuidan a sus mayores y ocupan un lugar propio en la comunidad, aunque tampoco allí todo es aceptación. Su existencia recuerda que el mundo indígena de América conocía más de dos maneras de ser.",
+          "dato": "Desde mediados de los años setenta Juchitán celebra la Vela de las Auténticas Intrépidas Buscadoras del Peligro, la gran fiesta muxe.",
+          "pregunta": { "q": "¿A qué pueblo indígena pertenecen las muxes?", "opciones": ["Maya", "Mapuche", "Zapoteca"], "ok": 2 }
+        },
+        {
+          "id": "sala1-07",
+          "anio": "Desde la Antigüedad",
+          "lugar": "India, Pakistán, Bangladés y Nepal",
+          "titulo": "Hijras: el tercer género del sur de Asia",
+          "texto": "Los textos antiguos de la India ya hablaban de una «tercera naturaleza». Las hijras, que viven en comunidades con sus propias maestras, llevan siglos bendiciendo bodas y nacimientos. El Imperio británico las fichó como «tribu criminal» en 1871 y las empujó a los márgenes. La justicia ha empezado a devolverles su sitio: Pakistán reconoció un tercer género en 2009, Bangladés en 2013 y el Supremo de la India en 2014.",
+          "dato": "La sentencia india, del 15 de abril de 2014, se conoce como NALSA por las siglas de la entidad que presentó el caso.",
+          "pregunta": { "q": "¿Qué hizo la ley colonial británica de 1871 con las hijras?", "opciones": ["Les dio derecho a voto", "Las registró como «tribu criminal»", "Les concedió tierras"], "ok": 1 }
+        },
+        {
+          "id": "sala1-08",
+          "anio": "Tradición viva",
+          "lugar": "Samoa, Hawái y Tahití",
+          "titulo": "Fa'afafine y māhū del Pacífico",
+          "texto": "En samoano, fa'afafine significa «a la manera de una mujer» y nombra a un género con sitio propio en la familia y en la vida del pueblo. En Hawái y Tahití, las personas māhū, «en el medio», eran maestras del hula y de los cantos, guardianas de genealogías y sanadoras. Los misioneros trajeron la vergüenza; hoy Oceanía recupera estos nombres con orgullo.",
+          "dato": "En la playa de Waikiki, cuatro grandes piedras recuerdan a cuatro māhū que llevaron las artes de curar desde Tahití.",
+          "pregunta": { "q": "¿Qué significa la palabra samoana fa'afafine?", "opciones": ["«A la manera de una mujer»", "«Hija del mar»", "«Dos caminos»"], "ok": 0 }
+        }
+      ]
+    },
+    {
+      "id": "sala2",
+      "titulo": "Pioneros",
+      "periodo": "1860–1933",
+      "intro": "En el siglo XIX unas pocas personas se atrevieron a decir en público lo que hasta entonces solo se susurraba, y a pedir que la ley dejara de castigarlo. Con ellas nacieron las palabras, la ciencia y las primeras organizaciones.",
+      "piezas": [
+        {
+          "id": "sala2-01",
+          "anio": "1867",
+          "lugar": "Múnich, Alemania",
+          "titulo": "Ulrichs toma la palabra",
+          "texto": "El 29 de agosto de 1867, el jurista Karl Heinrich Ulrichs subió a la tribuna del congreso de juristas alemanes para defender a quienes amaban a personas de su mismo sexo y reclamar que la ley los dejara en paz. Lo abuchearon hasta hacerlo callar. Ya había contado a su familia que él era uno de ellos. Muchos lo consideran el primer activista gay de la historia.",
+          "dato": "Murió en 1895 en L'Aquila (Italia), donde pasó exiliado sus últimos años.",
+          "pregunta": { "q": "¿Ante quién habló Ulrichs en 1867?", "opciones": ["Ante un congreso de juristas", "Ante el Parlamento británico", "Ante un tribunal militar"], "ok": 0 }
+        },
+        {
+          "id": "sala2-02",
+          "anio": "1868–1869",
+          "lugar": "Prusia",
+          "titulo": "Kertbeny inventa una palabra",
+          "texto": "El escritor austrohúngaro Karl Maria Kertbeny buscaba un término sin insulto dentro. En una carta a Ulrichs del 6 de mayo de 1868 escribió por primera vez «homosexual», y al año siguiente lo usó en dos folletos anónimos contra la ley prusiana que castigaba estas relaciones. Su argumento suena actual: lo que hacen dos adultos en privado no es asunto del Estado, y prohibirlo solo engorda a los chantajistas.",
+          "dato": "También acuñó la palabra «heterosexual»: las dos nacieron a la vez, de la misma pluma.",
+          "pregunta": { "q": "¿Qué defendía Kertbeny en sus folletos de 1869?", "opciones": ["Que la vida privada de los adultos no es asunto del Estado", "Que hacía falta una ley más dura", "Que el tema debía dejarse a la Iglesia"], "ok": 0 }
+        },
+        {
+          "id": "sala2-03",
+          "anio": "1895",
+          "lugar": "Londres, Reino Unido",
+          "titulo": "El juicio de Oscar Wilde",
+          "texto": "Era el dramaturgo más aplaudido de Londres cuando, el 25 de mayo de 1895, un tribunal lo condenó por «grave indecencia» a dos años de trabajos forzados, la pena máxima. Salió de la cárcel enfermo y arruinado, se marchó a Francia y murió en París en 1900. De aquel encierro nacieron «De profundis» y «La balada de la cárcel de Reading». Su caída asustó a toda una generación.",
+          "dato": "Firmó «La balada de la cárcel de Reading» como C.3.3, el número de su celda.",
+          "pregunta": { "q": "¿A qué pena fue condenado Oscar Wilde en 1895?", "opciones": ["Destierro de por vida", "Una multa", "Dos años de trabajos forzados"], "ok": 2 }
+        },
+        {
+          "id": "sala2-04",
+          "anio": "1897",
+          "lugar": "Berlín, Alemania",
+          "titulo": "El Comité Científico-Humanitario",
+          "texto": "En mayo de 1897 el médico Magnus Hirschfeld fundó con tres compañeros la que se considera la primera organización del mundo por los derechos de las personas homosexuales. Su lema era «Por la ciencia hacia la justicia». Su gran campaña fue una petición para derogar el artículo 175 del Código Penal alemán, que reunió más de seis mil firmas, entre ellas las de Albert Einstein, Thomas Mann y León Tolstói.",
+          "dato": "El Parlamento alemán rechazó la petición una y otra vez; el comité tuvo que disolverse en junio de 1933.",
+          "pregunta": { "q": "¿Cuál era el lema del comité de Hirschfeld?", "opciones": ["«Silencio = Muerte»", "«Por la ciencia hacia la justicia»", "«Amor es amor»"], "ok": 1 }
+        },
+        {
+          "id": "sala2-05",
+          "anio": "1901",
+          "lugar": "A Coruña, España",
+          "titulo": "Elisa y Marcela se casan",
+          "texto": "Las maestras Elisa Sánchez Loriga y Marcela Gracia Ibeas se casaron el 8 de junio de 1901 en la iglesia de San Jorge de A Coruña. Para lograrlo, Elisa se cortó el pelo, se vistió de traje y se hizo bautizar como Mario. Cuando la prensa las descubrió perdieron sus empleos y huyeron a Oporto y luego a Argentina. Es el primer matrimonio entre dos mujeres del que hay registro en España.",
+          "dato": "Ni la Iglesia ni el Registro Civil llegaron a anular el acta de aquella boda.",
+          "pregunta": { "q": "¿Con qué nombre se presentó Elisa ante el cura?", "opciones": ["Manuel", "Mario", "Martín"], "ok": 1 }
+        },
+        {
+          "id": "sala2-06",
+          "anio": "1901",
+          "lugar": "Ciudad de México, México",
+          "titulo": "El baile de los cuarenta y uno",
+          "texto": "La madrugada del 18 de noviembre de 1901 la policía irrumpió en un baile privado de la calle de la Paz y detuvo a cuarenta y un hombres, parte de ellos vestidos de mujer. Sin juicio alguno, a varios los mandaron a Yucatán a hacer trabajos forzados con el Ejército. La prensa se ensañó y el grabador Posada los dibujó en sus hojas volantes. Fue el primer gran escándalo que sacó el tema a la calle en México.",
+          "dato": "Según el rumor, eran cuarenta y dos, y al que faltaba, yerno del presidente Porfirio Díaz, lo dejaron escapar.",
+          "pregunta": { "q": "¿Qué castigo recibieron varios detenidos del baile?", "opciones": ["Trabajos forzados en Yucatán", "Una multa simbólica", "El exilio en España"], "ok": 0 }
+        },
+        {
+          "id": "sala2-07",
+          "anio": "1919",
+          "lugar": "Berlín, Alemania",
+          "titulo": "El Instituto de Sexología",
+          "texto": "El 6 de julio de 1919 Hirschfeld abrió en el barrio de Tiergarten un lugar que no existía en ningún otro sitio: consultas médicas y psicológicas, asesoría de pareja, sala de conferencias, museo y una biblioteca única sobre sexualidad y género. Allí se atendía sin juzgar a personas homosexuales y trans, y sus cirujanos practicaron algunas de las primeras operaciones de afirmación de género. Berlín fue, por unos años, la capital de la libertad.",
+          "dato": "Ese mismo 1919 Hirschfeld coescribió «Diferente a los demás», una de las primeras películas que trató con respeto a un personaje gay.",
+          "pregunta": { "q": "¿Qué ofrecía el Instituto además de consultas médicas?", "opciones": ["Un banco y una imprenta", "Una biblioteca y un museo", "Un cuartel y un hospital militar"], "ok": 1 }
+        },
+        {
+          "id": "sala2-08",
+          "anio": "1924",
+          "lugar": "Chicago, EE. UU.",
+          "titulo": "Henry Gerber y la Sociedad por los Derechos Humanos",
+          "texto": "Henry Gerber, empleado de correos nacido en Baviera, había conocido en Alemania el trabajo de Hirschfeld. De vuelta en Chicago registró la primera organización por los derechos de los homosexuales de Estados Unidos, legalizada el 24 de diciembre de 1924. Escribió a máquina su boletín, «Amistad y Libertad». Duró poco: en 1925 la policía registró su casa, lo detuvo y perdió el empleo y los ahorros.",
+          "dato": "Solo salieron dos números del boletín y no se conserva ningún ejemplar.",
+          "pregunta": { "q": "¿Cómo se llamaba el boletín de Gerber?", "opciones": ["«Amistad y Libertad»", "«La Voz del Lago»", "«El Triángulo»"], "ok": 0 }
+        }
+      ]
+    },
+    {
+      "id": "sala3",
+      "titulo": "Persecución y memoria",
+      "periodo": "1933–1987",
+      "intro": "Lo que se había avanzado se quemó en una sola noche, y durante décadas amar o vivir de otra manera significó cárcel, campo de concentración o tratamiento forzoso. Esta sala pide silencio y también pide algo más difícil: no olvidar.",
+      "piezas": [
+        {
+          "id": "sala3-01",
+          "anio": "1933",
+          "lugar": "Berlín, Alemania",
+          "titulo": "La noche de los libros quemados",
+          "texto": "El 6 de mayo de 1933, estudiantes nazis asaltaron el Instituto de Sexología de Hirschfeld y vaciaron su biblioteca. Cuatro días después, el 10 de mayo, miles de sus libros, revistas y archivos ardieron en la plaza de la Ópera junto a las obras de autores prohibidos. Décadas de investigación y miles de historias personales se perdieron en unas horas. Hirschfeld, que estaba de viaje, ya no volvió a Alemania.",
+          "dato": "Las estimaciones hablan de entre 12 000 y 25 000 volúmenes destruidos.",
+          "pregunta": { "q": "¿Qué institución fue asaltada cuatro días antes de la quema?", "opciones": ["La Universidad de Múnich", "El Instituto de Sexología", "El Museo de Pérgamo"], "ok": 1 }
+        },
+        {
+          "id": "sala3-02",
+          "anio": "1935",
+          "lugar": "Alemania",
+          "titulo": "El artículo 175 se endurece",
+          "texto": "El artículo 175 castigaba las relaciones entre hombres desde 1871. En 1935 el régimen nazi lo amplió: ya no hacía falta contacto físico para acabar ante el juez, y la pena llegó a cinco años. Unos cien mil hombres fueron detenidos y más de cincuenta mil, condenados. Lo más amargo vino después: Alemania Occidental mantuvo la versión nazi hasta 1969 y el artículo no desapareció del todo hasta 1994.",
+          "dato": "En 2017 el Parlamento alemán anuló las condenas de posguerra y aprobó indemnizaciones para los supervivientes.",
+          "pregunta": { "q": "¿En qué año se eliminó por completo el artículo 175?", "opciones": ["1945", "1969", "1994"], "ok": 2 }
+        },
+        {
+          "id": "sala3-03",
+          "anio": "1933–1945",
+          "lugar": "Campos de concentración nazis",
+          "titulo": "El triángulo rosa",
+          "texto": "Entre cinco mil y quince mil hombres fueron enviados a campos de concentración por homosexuales. En el uniforme les cosían un triángulo rosa con la punta hacia abajo. Sufrieron un trato especialmente cruel y muchos no salieron con vida. Para los supervivientes, 1945 no trajo justicia: seguían siendo delincuentes ante la ley y algunos volvieron a prisión. Décadas después, el movimiento hizo de aquella marca su emblema de memoria.",
+          "dato": "Alemania no anuló las condenas de la época nazi por el artículo 175 hasta 2002.",
+          "pregunta": { "q": "¿Qué ocurrió con muchos supervivientes del triángulo rosa tras 1945?", "opciones": ["Siguieron siendo considerados delincuentes", "Recibieron una pensión inmediata", "Fueron condecorados"], "ok": 0 }
+        },
+        {
+          "id": "sala3-04",
+          "anio": "1952",
+          "lugar": "Reino Unido",
+          "titulo": "Alan Turing, el héroe castigado",
+          "texto": "El matemático que ayudó a descifrar los códigos nazis y puso los cimientos de la informática fue juzgado el 31 de marzo de 1952 por «grave indecencia», el mismo delito que Wilde. Para evitar la cárcel aceptó un tratamiento hormonal conocido como castración química. Murió el 7 de junio de 1954, con 41 años. El Gobierno británico pidió perdón en 2009 y la reina lo indultó en 2013.",
+          "dato": "Desde 2021 su retrato figura en el billete de 50 libras, y una ley de 2017 que indulta a miles de condenados lleva su nombre.",
+          "pregunta": { "q": "¿En qué año recibió Turing el indulto real?", "opciones": ["1954", "1969", "2013"], "ok": 2 }
+        },
+        {
+          "id": "sala3-05",
+          "anio": "1953",
+          "lugar": "Washington D. C., EE. UU.",
+          "titulo": "El «terror lila»",
+          "texto": "En plena Guerra Fría, el presidente Eisenhower firmó en 1953 una orden que vetaba a las personas homosexuales en la Administración por «riesgo para la seguridad». Hubo interrogatorios, listas y delaciones; se calcula que unas cinco mil perdieron su trabajo. Uno de los despedidos, el astrónomo Frank Kameny, cesado en 1957, se negó a agachar la cabeza y dedicó el resto de su vida al activismo.",
+          "dato": "El Departamento de Estado pidió disculpas formales en enero de 2017.",
+          "pregunta": { "q": "¿Qué profesión tenía Frank Kameny cuando fue despedido?", "opciones": ["Astrónomo", "Diplomático", "Periodista"], "ok": 0 }
+        },
+        {
+          "id": "sala3-06",
+          "anio": "1954",
+          "lugar": "España",
+          "titulo": "La Ley de Vagos y Maleantes",
+          "texto": "La República aprobó esta ley en agosto de 1933 pensando en vagabundos y proxenetas; el pueblo la apodó «la Gandula». El 15 de julio de 1954 la dictadura de Franco la reformó para incluir a los homosexuales. No hacía falta cometer delito alguno: bastaba ser considerado «peligroso» para acabar internado en una colonia de trabajo, desterrado de la propia ciudad y bajo vigilancia.",
+          "dato": "La reforma ordenaba internarlos en «instituciones especiales», separados del resto de los presos.",
+          "pregunta": { "q": "¿Qué apodo popular recibió la Ley de Vagos y Maleantes?", "opciones": ["«La Gandula»", "«La Mordaza»", "«La Pepa»"], "ok": 0 }
+        },
+        {
+          "id": "sala3-07",
+          "anio": "1970",
+          "lugar": "España",
+          "titulo": "Peligrosidad y Rehabilitación Social",
+          "texto": "En agosto de 1970 otra ley sustituyó a la anterior y señaló como peligrosos a quienes realizaran «actos de homosexualidad», con hasta cinco años de internamiento. A muchos hombres los enviaron a las cárceles de Huelva y Badajoz. Tras la muerte de Franco, la presión de los primeros frentes de liberación logró que esos actos salieran de la ley: la reforma se firmó el 26 de diciembre de 1978.",
+          "dato": "La ley no se derogó por completo hasta noviembre de 1995, y las fichas policiales pesaron sobre sus víctimas durante años.",
+          "pregunta": { "q": "¿A qué dos cárceles se enviaba a muchos hombres homosexuales?", "opciones": ["Huelva y Badajoz", "Burgos y Soria", "Vigo y Gijón"], "ok": 0 }
+        },
+        {
+          "id": "sala3-08",
+          "anio": "1987",
+          "lugar": "Ámsterdam, Países Bajos",
+          "titulo": "Homomonument: la memoria en piedra",
+          "texto": "El 5 de septiembre de 1987 se inauguró junto a un canal de Ámsterdam el primer monumento del mundo dedicado a las personas homosexuales perseguidas por el nazismo. La artista Karin Daan lo formó con tres triángulos de granito rosa que dibujan otro mayor: uno baja hasta el agua, otro se alza, otro queda a ras de suelo. Convirtió una marca de vergüenza en un lugar donde dejar flores.",
+          "dato": "Después llegaron otros memoriales, y en el jardín de este museo los triángulos rosas continúan esa tradición.",
+          "pregunta": { "q": "¿De qué material son los triángulos del Homomonument?", "opciones": ["Bronce", "Granito rosa", "Vidrio"], "ok": 1 }
+        }
+      ]
+    },
+    {
+      "id": "sala4",
+      "titulo": "Stonewall y los primeros Orgullos",
+      "periodo": "1966–1979",
+      "intro": "En apenas trece años, una taza de café lanzada en San Francisco y una redada en un bar de Nueva York acabaron en marchas por medio mundo. Aquí empieza el Orgullo tal y como lo conocemos: en la calle y a cara descubierta.",
+      "piezas": [
+        {
+          "id": "sala4-01",
+          "anio": "1966",
+          "lugar": "San Francisco, EE. UU.",
+          "titulo": "La cafetería Compton's",
+          "texto": "Una noche de agosto de 1966, en una cafetería del barrio de Tenderloin abierta hasta la madrugada, un policía intentó llevarse detenida a una mujer trans. Ella le tiró el café a la cara. Volaron azucareros, saltaron los ventanales y la pelea siguió en la calle. Mujeres trans, drag queens y jóvenes sin techo plantaron cara juntos, tres años antes de Stonewall.",
+          "dato": "No se sabe el día exacto: ningún periódico lo contó. En 2025 el edificio entró en el registro de lugares históricos de EE. UU.",
+          "pregunta": { "q": "¿Qué gesto desató la revuelta de Compton's?", "opciones": ["Un discurso en la barra", "Un café lanzado a un policía", "Un apagón"], "ok": 1 }
+        },
+        {
+          "id": "sala4-02",
+          "anio": "1969",
+          "lugar": "Nueva York, EE. UU.",
+          "titulo": "La noche de Stonewall",
+          "texto": "A la 1:20 de la madrugada del 28 de junio de 1969 la policía entró en el Stonewall Inn, un bar de Christopher Street controlado por la mafia. Las redadas eran rutina; lo nuevo fue la respuesta. La clientela y el vecindario se negaron a dispersarse y las protestas duraron seis días. Entre los rostros de aquellas noches están Marsha P. Johnson, Sylvia Rivera y Stormé DeLarverie.",
+          "dato": "El bar y su entorno son monumento nacional desde 2016, y la policía de Nueva York pidió perdón en 2019.",
+          "pregunta": { "q": "¿Cuánto duraron las protestas de Stonewall?", "opciones": ["Una hora", "Unos seis días", "Tres meses"], "ok": 1 }
+        },
+        {
+          "id": "sala4-03",
+          "anio": "1970",
+          "lugar": "Nueva York, EE. UU.",
+          "titulo": "La primera marcha",
+          "texto": "Un año después, el domingo 28 de junio de 1970, varios miles de personas caminaron desde Greenwich Village hasta Central Park: cincuenta y una manzanas a plena luz del día y sin esconder la cara. Lo llamaron Día de la Liberación de Christopher Street. Entre quienes lo organizaron estaban Craig Rodwell, Ellen Broidy y Brenda Howard. De esa caminata descienden todas las marchas del Orgullo del mundo.",
+          "dato": "Iban tan nerviosos que recorrieron el trayecto en menos de la mitad del tiempo previsto.",
+          "pregunta": { "q": "¿Dónde terminó la marcha de 1970?", "opciones": ["En Times Square", "En Central Park", "En el puente de Brooklyn"], "ok": 1 }
+        },
+        {
+          "id": "sala4-04",
+          "anio": "1977",
+          "lugar": "Barcelona, España",
+          "titulo": "Las Ramblas, 26 de junio",
+          "texto": "Con las leyes franquistas aún en vigor, entre cuatro y cinco mil personas bajaron por las Ramblas convocadas por el Front d'Alliberament Gai de Catalunya, que seguía siendo ilegal. Gritaban «Nosaltres no tenim por, nosaltres som»: no tenemos miedo, somos. La policía cargó y disparó pelotas de goma; hubo heridos graves. Fue la primera manifestación del Orgullo en España, y abrió el camino a todas las demás.",
+          "dato": "Un médico detenido aquel día, Oriol Martí, pasó 56 días preso en la cárcel Modelo.",
+          "pregunta": { "q": "¿Qué organización convocó la marcha de Barcelona?", "opciones": ["El Front d'Alliberament Gai de Catalunya", "El Ayuntamiento", "Un sindicato de actores"], "ok": 0 }
+        },
+        {
+          "id": "sala4-05",
+          "anio": "1978",
+          "lugar": "Sídney, Australia",
+          "titulo": "El primer Mardi Gras",
+          "texto": "La noche del 24 de junio de 1978 un desfile festivo por Oxford Street terminó con una carga policial y cincuenta y tres personas detenidas. Un gran diario publicó sus nombres, direcciones y profesiones, y muchas perdieron el empleo. En lugar de esconderse, volvieron al año siguiente. A quienes estuvieron allí se les llama «78ers» y desde 1998 abren el desfile, hoy una de las grandes fiestas del planeta.",
+          "dato": "El Parlamento de Nueva Gales del Sur y el periódico pidieron perdón en 2016; la policía, en 2018.",
+          "pregunta": { "q": "¿Cuántas personas fueron detenidas en el primer Mardi Gras?", "opciones": ["Ninguna", "53", "Más de mil"], "ok": 1 }
+        },
+        {
+          "id": "sala4-06",
+          "anio": "1978",
+          "lugar": "San Francisco, EE. UU.",
+          "titulo": "Ocho franjas al viento",
+          "texto": "El 25 de junio de 1978 ondearon por primera vez dos enormes banderas cosidas y teñidas a mano por Gilbert Baker, Lynn Segerblom, James McNamara y una treintena de voluntarios. Tenían ocho colores: rosa por el sexo, rojo por la vida, naranja por la sanación, amarillo por el sol, verde por la naturaleza, turquesa por el arte, añil por la serenidad y violeta por el espíritu.",
+          "dato": "Un trozo de una de aquellas banderas apareció entre las cosas de Baker y volvió a San Francisco en 2021.",
+          "pregunta": { "q": "¿Qué simbolizaba el rojo en la bandera de 1978?", "opciones": ["La vida", "La valentía", "La sangre derramada"], "ok": 0 }
+        },
+        {
+          "id": "sala4-07",
+          "anio": "1978",
+          "lugar": "Madrid, España",
+          "titulo": "Madrid sale a la calle",
+          "texto": "El 25 de junio de 1978 unas siete mil personas marcharon por la avenida de Menéndez Pelayo, desde O'Donnell hasta la plaza de Mariano de Cavia, convocadas por el Frente de Liberación Homosexual de Castilla. Pedían la derogación de la Ley de Peligrosidad Social, que seis meses después dejó de perseguir la homosexualidad. De aquella tarde junto al Retiro viene uno de los Orgullos más multitudinarios de Europa.",
+          "dato": "Fue el mismo día en que la bandera arcoíris se estrenaba en San Francisco, a nueve mil kilómetros.",
+          "pregunta": { "q": "¿Qué ley pedían derogar en Madrid en 1978?", "opciones": ["La Ley de Prensa", "La Ley de Peligrosidad Social", "La Ley del Suelo"], "ok": 1 }
+        },
+        {
+          "id": "sala4-08",
+          "anio": "1979",
+          "lugar": "Ciudad de México, México",
+          "titulo": "México marcha",
+          "texto": "En 1978 ya habían salido contingentes homosexuales en dos marchas de la izquierda, la del 26 de julio y la del 2 de octubre. En junio de 1979 tres grupos, el Frente Homosexual de Acción Revolucionaria, Lambda y las lesbianas de Oikabeth, convocaron la primera marcha propia. Partieron de la plaza Carlos Finlay y avanzaron por la calle Río Lerma, lejos de las grandes avenidas. Hoy es una de las mayores de América Latina.",
+          "dato": "En 1980 salieron unas 150 personas; al acabar eran más de mil, porque el público se fue sumando.",
+          "pregunta": { "q": "¿Cuál de estos grupos convocó la marcha mexicana de 1979?", "opciones": ["Oikabeth", "ACT UP", "Los 78ers"], "ok": 0 }
+        }
+      ]
+    },
+    {
+      "id": "sala5",
+      "titulo": "La crisis del sida y la respuesta comunitaria",
+      "periodo": "1981–hoy",
+      "intro": "Una enfermedad desconocida se llevó a una generación mientras muchos gobiernos miraban hacia otro lado. La comunidad respondió cuidando, protestando y aprendiendo medicina a toda prisa, y cambió para siempre la relación entre pacientes y ciencia.",
+      "piezas": [
+        {
+          "id": "sala5-01",
+          "anio": "1981",
+          "lugar": "Los Ángeles, EE. UU.",
+          "titulo": "Cinco casos en un boletín",
+          "texto": "El 5 de junio de 1981 un boletín sanitario de Estados Unidos describió una neumonía rarísima en cinco hombres gays jóvenes de Los Ángeles. Era el primer aviso de una epidemia que aún no tenía nombre; el término «sida» no se empezó a usar hasta septiembre de 1982. Ante el abandono oficial, en enero de 1982 un grupo de amigos fundó en Nueva York la primera organización comunitaria de ayuda.",
+          "dato": "En España el primer caso se diagnosticó en octubre de 1981 en el Hospital Vall d'Hebron de Barcelona.",
+          "pregunta": { "q": "¿Cuántos casos describía el boletín de junio de 1981?", "opciones": ["Cinco", "Quinientos", "Cinco mil"], "ok": 0 }
+        },
+        {
+          "id": "sala5-02",
+          "anio": "1983",
+          "lugar": "París, Francia",
+          "titulo": "El virus tiene rostro",
+          "texto": "En mayo de 1983 el equipo de Françoise Barré-Sinoussi, en el Instituto Pasteur, publicó el hallazgo de un retrovirus que podía ser la causa del sida: el que luego se llamaría VIH. Saber qué se combatía permitió crear pruebas de detección y, con el tiempo, medicamentos. El primero, el AZT, se aprobó en marzo de 1987, caro y con muchos efectos secundarios, pero abrió la puerta.",
+          "dato": "Barré-Sinoussi y Luc Montagnier recibieron el Nobel de Medicina en 2008 por el descubrimiento.",
+          "pregunta": { "q": "¿Dónde se identificó el virus en 1983?", "opciones": ["En el Instituto Pasteur", "En la Universidad de Oxford", "En un hospital de Tokio"], "ok": 0 }
+        },
+        {
+          "id": "sala5-03",
+          "anio": "1987",
+          "lugar": "Nueva York, EE. UU.",
+          "titulo": "ACT UP: actuar para vivir",
+          "texto": "El 12 de marzo de 1987, tras una charla encendida del escritor Larry Kramer, nació ACT UP. Doce días después cortaron Wall Street para denunciar el precio de los fármacos, y en octubre de 1988 paralizaron durante un día la agencia del medicamento. Sus activistas estudiaban los ensayos clínicos tan a fondo como los científicos. Su cartel, un triángulo rosa sobre negro, decía «Silencio = Muerte».",
+          "dato": "El triángulo rosa del cartel apunta hacia arriba, al revés que el de los campos nazis.",
+          "pregunta": { "q": "¿Qué lema acompañaba al triángulo rosa de ACT UP?", "opciones": ["«Amor es amor»", "«Silencio = Muerte»", "«Ni un paso atrás»"], "ok": 1 }
+        },
+        {
+          "id": "sala5-04",
+          "anio": "1987",
+          "lugar": "Washington D. C., EE. UU.",
+          "titulo": "El edredón de los nombres",
+          "texto": "El activista Cleve Jones tuvo la idea en 1985, al ver un muro cubierto de carteles con nombres de fallecidos: parecía una colcha de retales. El 11 de octubre de 1987 el edredón se desplegó en la gran explanada del National Mall con 1920 paneles cosidos por familias, parejas y amigos. Cada panel mide 0,9 por 1,8 metros, el tamaño aproximado de una tumba. Fue la manera de convertir cifras en personas.",
+          "dato": "Hoy supera los 50 000 paneles, recuerda a casi 110 000 personas y pesa unas 54 toneladas.",
+          "pregunta": { "q": "¿Por qué cada panel mide 0,9 × 1,8 metros?", "opciones": ["Es el tamaño aproximado de una tumba", "Es la medida de una bandera", "Cabe en una maleta"], "ok": 0 }
+        },
+        {
+          "id": "sala5-05",
+          "anio": "1991",
+          "lugar": "Nueva York, EE. UU.",
+          "titulo": "El lazo rojo",
+          "texto": "Un grupo de artistas del colectivo Visual AIDS buscaba un gesto sencillo para mostrar cariño hacia quienes vivían con el virus y quienes los cuidaban. Eligieron una cinta roja doblada y prendida con un imperdible: roja por la sangre y por la pasión, «como una tarjeta de San Valentín». Decidieron no firmarlo ni registrarlo, para que nadie pudiera hacer negocio. En meses dio la vuelta al mundo.",
+          "dato": "El actor Jeremy Irons lo lució ante las cámaras en los premios Tony de 1991, y de allí saltó a todas las solapas.",
+          "pregunta": { "q": "¿Por qué no se registró el lazo rojo?", "opciones": ["Para que nadie hiciera negocio con él", "Porque lo prohibía la ley", "Porque se perdió el diseño"], "ok": 0 }
+        },
+        {
+          "id": "sala5-06",
+          "anio": "1996",
+          "lugar": "Vancouver, Canadá, y Brasil",
+          "titulo": "El cóctel que cambió el pronóstico",
+          "texto": "En la conferencia mundial de Vancouver de 1996 se presentaron los resultados de combinar varios fármacos a la vez. Por primera vez el virus quedaba controlado y la gente salía de los hospitales. Faltaba que el tratamiento llegara a todos: el 13 de noviembre de ese año, Brasil aprobó una ley que garantizaba los medicamentos gratis en la sanidad pública, un ejemplo para los países del Sur.",
+          "dato": "Aquel tratamiento exigía decenas de pastillas diarias; hoy muchas personas toman una sola.",
+          "pregunta": { "q": "¿Qué garantizó Brasil por ley en noviembre de 1996?", "opciones": ["El cierre de fronteras", "Medicamentos gratuitos en la sanidad pública", "Pruebas obligatorias"], "ok": 1 }
+        },
+        {
+          "id": "sala5-07",
+          "anio": "1998",
+          "lugar": "Ciudad del Cabo, Sudáfrica",
+          "titulo": "Sudáfrica exige tratamiento",
+          "texto": "El 10 de diciembre de 1998, Día de los Derechos Humanos, Zackie Achmat y diez activistas más fundaron la Campaña de Acción por el Tratamiento. En el país con más personas con VIH del mundo, los fármacos eran un lujo y el Gobierno dudaba de la ciencia. Fueron a los tribunales y ganaron: el Estado tuvo que ofrecer en sus clínicas la medicación que evita la transmisión de madre a hijo.",
+          "dato": "Achmat, que vive con VIH, se negó a tomar antirretrovirales hasta que estuvieran al alcance de todos los sudafricanos.",
+          "pregunta": { "q": "¿Qué promesa hizo Zackie Achmat?", "opciones": ["No medicarse hasta que todos pudieran hacerlo", "Dejar el país", "Presentarse a presidente"], "ok": 0 }
+        },
+        {
+          "id": "sala5-08",
+          "anio": "2016",
+          "lugar": "Todo el mundo",
+          "titulo": "Indetectable = Intransmisible",
+          "texto": "En 2016 una campaña resumió en dos palabras lo que la ciencia había demostrado con miles de parejas: quien toma su tratamiento y mantiene el virus indetectable no lo transmite por vía sexual. A eso se suma la PrEP, la medicación preventiva aprobada en 2012. Queda mucho por hacer: en 2025 vivían con VIH 41 millones de personas y nueve millones seguían sin tratamiento. Hoy el gran enemigo es el estigma.",
+          "dato": "En 2025 se aprobó una PrEP inyectable que protege con solo dos pinchazos al año.",
+          "pregunta": { "q": "¿Qué significa «I = I»?", "opciones": ["Igualdad = Inclusión", "Indetectable = Intransmisible", "Información = Inmunidad"], "ok": 1 }
+        }
+      ]
+    },
+    {
+      "id": "sala6",
+      "titulo": "Derechos y leyes",
+      "periodo": "1990–2025",
+      "intro": "Dejar de ser delito fue el primer paso; dejar de ser enfermedad, el segundo; el tercero, que la ley protegiera las familias y los nombres de cada cual. Esta sala sigue el rastro de esas conquistas por cinco continentes.",
+      "piezas": [
+        {
+          "id": "sala6-01",
+          "anio": "1990",
+          "lugar": "Ginebra, Suiza",
+          "titulo": "La OMS borra una «enfermedad»",
+          "texto": "El 17 de mayo de 1990 la Organización Mundial de la Salud retiró la homosexualidad de su clasificación de enfermedades. Los psiquiatras estadounidenses lo habían hecho en diciembre de 1973, tras años de protestas. Con una firma, millones de personas dejaron de estar «enfermas» y perdieron su excusa los tratamientos para «curarlas». Por eso cada 17 de mayo se celebra el Día Internacional contra la LGTBIfobia.",
+          "dato": "El día se conmemora desde 2005; la transfobia se sumó al nombre en 2009 y la bifobia en 2015.",
+          "pregunta": { "q": "¿Qué se celebra cada 17 de mayo?", "opciones": ["El Día Internacional contra la LGTBIfobia", "El aniversario de Stonewall", "El Día de la Visibilidad Lésbica"], "ok": 0 }
+        },
+        {
+          "id": "sala6-02",
+          "anio": "1996",
+          "lugar": "Sudáfrica",
+          "titulo": "Una Constitución pionera",
+          "texto": "Al salir del apartheid, Sudáfrica escribió una Constitución que no quería dejar a nadie fuera. Fue la primera del mundo en prohibir expresamente la discriminación por orientación sexual. Detrás estaban activistas como Simon Nkoli, que luchó a la vez contra el racismo y la homofobia. De ahí vino lo demás: en 1998 cayeron las leyes contra la sodomía y el 30 de noviembre de 2006 llegó el matrimonio igualitario.",
+          "dato": "Sudáfrica fue el quinto país del mundo, y el primero de África, en aprobar el matrimonio igualitario.",
+          "pregunta": { "q": "¿En qué fue pionera la Constitución sudafricana?", "opciones": ["En prohibir discriminar por orientación sexual", "En abolir la monarquía", "En crear el voto electrónico"], "ok": 0 }
+        },
+        {
+          "id": "sala6-03",
+          "anio": "2001",
+          "lugar": "Ámsterdam, Países Bajos",
+          "titulo": "Las primeras bodas",
+          "texto": "El 1 de abril de 2001 los Países Bajos se convirtieron en el primer país del mundo donde dos personas del mismo sexo podían casarse con todas las de la ley. Ese mismo día, el alcalde de Ámsterdam, Job Cohen, casó a cuatro parejas en el ayuntamiento. El Parlamento lo había aprobado con holgura unos meses antes. Lo que parecía impensable pasó a ser un trámite municipal con tarta y confeti.",
+          "dato": "Cohen se hizo nombrar oficial del registro expresamente para poder celebrar él aquellas bodas.",
+          "pregunta": { "q": "¿Cuántas parejas casó el alcalde Cohen aquel día?", "opciones": ["Una", "Cuatro", "Cien"], "ok": 1 }
+        },
+        {
+          "id": "sala6-04",
+          "anio": "2005",
+          "lugar": "Madrid, España",
+          "titulo": "España dice «sí, quiero»",
+          "texto": "El 30 de junio de 2005 el Congreso aprobó por 187 votos contra 147 la ley que abría el matrimonio a las parejas del mismo sexo, adopción incluida. Entró en vigor el 3 de julio y convirtió a España en el tercer país del mundo en lograrlo, tras Países Bajos y Bélgica. El país que treinta años antes encarcelaba a los homosexuales pasó a ser un referente.",
+          "dato": "La primera boda fue el 11 de julio en Tres Cantos (Madrid). El Tribunal Constitucional avaló la ley en 2012 por ocho votos a tres.",
+          "pregunta": { "q": "¿Qué puesto ocupó España entre los países con matrimonio igualitario?", "opciones": ["Primero", "Tercero", "Décimo"], "ok": 1 }
+        },
+        {
+          "id": "sala6-05",
+          "anio": "2010",
+          "lugar": "Buenos Aires, Argentina",
+          "titulo": "Argentina abre camino en América Latina",
+          "texto": "Tras catorce horas de debate, en la madrugada del 15 de julio de 2010 el Senado argentino aprobó el matrimonio igualitario por 33 votos a 27, con miles de personas esperando en la plaza pese al frío. Argentina fue el primer país de América Latina y el décimo del mundo. Después llegaron Uruguay, Brasil, Colombia, México, Chile, Ecuador, Costa Rica y Cuba.",
+          "dato": "Meses antes, el 28 de diciembre de 2009, Alex Freyre y José María Di Bello ya se habían casado en Ushuaia gracias a un decreto provincial.",
+          "pregunta": { "q": "¿Cuál fue el resultado de la votación en el Senado argentino?", "opciones": ["33 a 27", "60 a 0", "30 a 30"], "ok": 0 }
+        },
+        {
+          "id": "sala6-06",
+          "anio": "2012",
+          "lugar": "Argentina",
+          "titulo": "Mi nombre, mi documento",
+          "texto": "El 9 de mayo de 2012 el Senado argentino aprobó la Ley de Identidad de Género sin un solo voto en contra. Desde entonces basta la palabra de la persona para cambiar nombre y sexo en el documento: ni jueces, ni diagnósticos, ni cirugías. Y quien quiera tratamientos los tiene cubiertos por la sanidad. Fue pionera en el mundo y sirvió de modelo a muchas leyes posteriores.",
+          "dato": "El trámite es gratuito, no requiere abogado y el número del documento no cambia.",
+          "pregunta": { "q": "¿Qué exige la ley argentina para cambiar el nombre y el sexo registral?", "opciones": ["Un diagnóstico médico", "Una sentencia judicial", "Solo la voluntad de la persona"], "ok": 2 }
+        },
+        {
+          "id": "sala6-07",
+          "anio": "2015",
+          "lugar": "Irlanda",
+          "titulo": "Cuando lo decidió la gente",
+          "texto": "El 22 de mayo de 2015 Irlanda fue el primer país que aprobó el matrimonio igualitario en las urnas: el 62 % votó a favor. Miles de jóvenes emigrados volvieron a casa solo para votar. Dos años después, Australia preguntó por correo a su ciudadanía y el sí obtuvo el 61,6 %; la ley entró en vigor el 9 de diciembre de 2017. En ambos casos pesaron las conversaciones en familia.",
+          "dato": "En la consulta australiana participó el 79,5 % del censo, aunque votar era voluntario.",
+          "pregunta": { "q": "¿Qué país fue el primero en aprobar el matrimonio igualitario por voto popular?", "opciones": ["Australia", "Irlanda", "Suiza"], "ok": 1 }
+        },
+        {
+          "id": "sala6-08",
+          "anio": "2018",
+          "lugar": "Nueva Delhi, India",
+          "titulo": "La India anula una ley colonial",
+          "texto": "El 6 de septiembre de 2018, cinco jueces del Tribunal Supremo de la India decidieron por unanimidad que el artículo 377, una herencia del Código Penal británico, no podía castigar las relaciones consentidas entre adultos del mismo sexo. La sentencia devolvió la dignidad legal a millones de personas. Una de las magistradas, Indu Malhotra, escribió que la historia les debía una disculpa a ellas y a sus familias.",
+          "dato": "El mismo tribunal había mantenido la ley en 2013; cinco años después reconoció su error.",
+          "pregunta": { "q": "¿De dónde procedía el artículo 377?", "opciones": ["De una costumbre local", "De la legislación colonial británica", "De un tratado internacional"], "ok": 1 }
+        },
+        {
+          "id": "sala6-09",
+          "anio": "2019",
+          "lugar": "Taipéi, Taiwán",
+          "titulo": "Asia celebra sus primeras bodas",
+          "texto": "El activista Chi Chia-wei llevaba desde los años ochenta reclamando casarse. El 24 de mayo de 2017 el Tribunal Constitucional de Taiwán le dio la razón y concedió dos años al Parlamento para cambiar la ley. Justo dos años después, el 24 de mayo de 2019, se celebraron las primeras bodas igualitarias de Asia: 526 parejas se casaron el primer día, casi el doble de mujeres que de hombres.",
+          "dato": "Tailandia fue el segundo país de Asia: su ley entró en vigor el 23 de enero de 2025 y ese día se casaron más de 1700 parejas.",
+          "pregunta": { "q": "¿Cuántas parejas se casaron en Taiwán el primer día?", "opciones": ["12", "526", "10 000"], "ok": 1 }
+        }
+      ]
+    },
+    {
+      "id": "sala7",
+      "titulo": "Las letras de la sigla y sus banderas",
+      "periodo": "1979–2021",
+      "intro": "Cada letra de la sigla es una comunidad que un día pidió ser nombrada, y casi todas cosieron su propia bandera. Detrás de cada una hay una persona concreta, una fecha y unos colores elegidos con intención.",
+      "piezas": [
+        {
+          "id": "sala7-01",
+          "anio": "1979",
+          "lugar": "San Francisco, EE. UU.",
+          "titulo": "De ocho franjas a seis",
+          "texto": "La bandera original tenía ocho colores, pero la realidad se impuso. El rosa fuerte desapareció primero, porque esa tela apenas se fabricaba. En 1979 cayó el turquesa: para colgar la bandera partida en dos mitades de las farolas hacía falta un número par de franjas. Quedaron rojo, naranja, amarillo, verde, azul y violeta, la versión que ha dado la vuelta al mundo.",
+          "dato": "El MoMA de Nueva York incorporó la bandera arcoíris a su colección de diseño en 2015.",
+          "pregunta": { "q": "¿Por qué desapareció la franja rosa?", "opciones": ["Porque la tela era difícil de conseguir", "Porque no gustaba", "Por una prohibición"], "ok": 0 }
+        },
+        {
+          "id": "sala7-02",
+          "anio": "1998",
+          "lugar": "Estados Unidos",
+          "titulo": "B de bisexual",
+          "texto": "El activista Michael Page presentó la bandera bisexual el 5 de diciembre de 1998. Tiene una franja rosa ancha arriba, una azul ancha abajo y, entre ambas, una violeta más estrecha donde los dos colores se mezclan. Page quería que las personas bisexuales, a menudo invisibles tanto entre heterosexuales como entre gays y lesbianas, tuvieran un símbolo propio que nadie pudiera confundir.",
+          "dato": "El rosa y el azul ocupan dos quintos cada uno; el violeta, solo un quinto.",
+          "pregunta": { "q": "¿Qué color ocupa el centro de la bandera bisexual?", "opciones": ["Violeta", "Blanco", "Amarillo"], "ok": 0 }
+        },
+        {
+          "id": "sala7-03",
+          "anio": "1999",
+          "lugar": "Phoenix, EE. UU.",
+          "titulo": "T de trans",
+          "texto": "Monica Helms, mujer trans y veterana de la Marina, diseñó la bandera en 1999 y la llevó por primera vez a un Orgullo en Phoenix al año siguiente. Tiene cinco franjas: celeste, rosa, blanca, rosa y celeste. Los dos primeros son los colores que la tradición reserva a niños y niñas; el blanco es para quienes están en transición, son intersexuales o tienen un género neutro.",
+          "dato": "Helms donó la bandera original al museo Smithsonian en 2014, y desde 2020 existe como emoji.",
+          "pregunta": { "q": "¿Quién diseñó la bandera trans?", "opciones": ["Gilbert Baker", "Monica Helms", "Sylvia Rivera"], "ok": 1 }
+        },
+        {
+          "id": "sala7-04",
+          "anio": "2010",
+          "lugar": "Internet",
+          "titulo": "A de asexual",
+          "texto": "La bandera asexual nació de una votación en línea. En el verano de 2010 los foros de la red AVEN, la mayor comunidad asexual del mundo, propusieron diseños y ganó el de un usuario que firmaba «standup». Sus cuatro franjas son negra por la asexualidad, gris por la zona intermedia de la demisexualidad, blanca por las parejas y aliados no asexuales, y violeta por la comunidad.",
+          "dato": "Los colores vienen del triángulo que ya usaba AVEN como emblema.",
+          "pregunta": { "q": "¿Cómo se eligió la bandera asexual?", "opciones": ["Por una votación en línea", "Por un concurso de televisión", "Por decisión de un gobierno"], "ok": 0 }
+        },
+        {
+          "id": "sala7-05",
+          "anio": "2013",
+          "lugar": "Australia",
+          "titulo": "I de intersex",
+          "texto": "Morgan Carpenter, de la organización que hoy se llama Intersex Human Rights Australia, creó esta bandera en julio de 2013. Buscaba colores libres de asociaciones de género y eligió el amarillo y el violeta. En el centro, un círculo morado sin adornos: entero e intacto. Representa el derecho de las personas intersexuales a decidir sobre su propio cuerpo, sin cirugías impuestas en la infancia.",
+          "dato": "Según su creador, el círculo simboliza la plenitud y todo lo que una persona puede llegar a ser.",
+          "pregunta": { "q": "¿Qué figura ocupa el centro de la bandera intersex?", "opciones": ["Una estrella", "Un triángulo", "Un círculo"], "ok": 2 }
+        },
+        {
+          "id": "sala7-06",
+          "anio": "2014",
+          "lugar": "Internet",
+          "titulo": "N de no binaria",
+          "texto": "Kye Rowan creó la bandera no binaria en febrero de 2014 para quienes no se sentían representados por los símbolos anteriores. Tiene cuatro franjas: amarilla por quienes viven fuera del binario de género, blanca por quienes tienen varios géneros, violeta por quienes se sitúan entre lo masculino y lo femenino, y negra por quienes no tienen género. No pretendía sustituir a ninguna otra bandera, sino ondear a su lado.",
+          "dato": "Convive con la bandera «genderqueer», de 2011, obra de Marilyn Roxie.",
+          "pregunta": { "q": "¿Qué representa la franja negra de la bandera no binaria?", "opciones": ["El luto", "A las personas sin género", "La noche"], "ok": 1 }
+        },
+        {
+          "id": "sala7-07",
+          "anio": "2018",
+          "lugar": "Internet",
+          "titulo": "L de lesbiana",
+          "texto": "La bandera lésbica ha tenido varias vidas: una violeta con el hacha de doble filo, el labrys, de 1999, y otra en tonos rosas de 2010. La más usada hoy se atribuye a la bloguera Emily Gwen, que en 2018 propuso una gama del naranja al rosa con el blanco en medio. Sus franjas hablan de independencia, comunidad, serenidad, amor y de maneras propias de ser mujer.",
+          "dato": "Nació con siete franjas, pero la versión de cinco es la que más se ve en las marchas.",
+          "pregunta": { "q": "¿Qué símbolo aparecía en la bandera lésbica de 1999?", "opciones": ["Un hacha de doble filo", "Una luna", "Una rosa"], "ok": 0 }
+        },
+        {
+          "id": "sala7-08",
+          "anio": "2018",
+          "lugar": "Estados Unidos",
+          "titulo": "La bandera del progreso",
+          "texto": "En 2017 Filadelfia añadió al arcoíris una franja negra y otra marrón por las personas racializadas. Un año después, Daniel Quasar reunió esas franjas con los colores trans en una flecha que avanza desde el mástil: señala que aún queda camino y quién debe ir delante. En 2021 Valentino Vecchietti sumó el círculo morado sobre fondo amarillo de la bandera intersex.",
+          "dato": "La flecha apunta hacia la derecha para indicar movimiento hacia delante.",
+          "pregunta": { "q": "¿Qué forma añadió Daniel Quasar a la bandera arcoíris?", "opciones": ["Un corazón", "Una flecha junto al mástil", "Una estrella central"], "ok": 1 }
+        }
+      ]
+    },
+    {
+      "id": "sala8",
+      "titulo": "El mundo hoy y lo que falta",
+      "periodo": "Siglo XXI",
+      "intro": "Nunca tantas personas habían podido vivir su vida abiertamente, y sin embargo en un tercio del planeta sigue siendo delito. La última sala no cierra la historia: te la deja en las manos.",
+      "piezas": [
+        {
+          "id": "sala8-01",
+          "anio": "2026",
+          "lugar": "Todo el mundo",
+          "titulo": "El mapa de lo prohibido",
+          "texto": "Según los datos de ILGA Mundo publicados en junio de 2026, 65 Estados miembros de la ONU castigan todavía las relaciones consentidas entre personas del mismo sexo. En siete de ellos la ley prevé la pena de muerte. En el otro platillo, 37 Estados y Taiwán reconocen el matrimonio igualitario. Haz girar el globo: verás que el lugar donde naces decide aún demasiado.",
+          "dato": "En 2025 el número de países que penalizan creció por primera vez en casi una década.",
+          "pregunta": { "q": "¿Cuántos Estados de la ONU penalizaban estas relaciones en junio de 2026, según ILGA Mundo?", "opciones": ["12", "65", "150"], "ok": 1 }
+        },
+        {
+          "id": "sala8-02",
+          "anio": "2023–2026",
+          "lugar": "África y el Caribe",
+          "titulo": "Avances y retrocesos",
+          "texto": "La historia no avanza en línea recta. Uganda aprobó en mayo de 2023 una de las leyes más duras del mundo, con cadena perpetua y pena de muerte en algunos supuestos. Burkina Faso penalizó por primera vez en 2025 y Trinidad y Tobago dio marcha atrás a su despenalización. Pero ese mismo periodo Santa Lucía despenalizó y Botsuana borró de sus códigos los restos de la ley colonial.",
+          "dato": "Buena parte de las leyes que hoy castigan en África, Asia y el Caribe fueron impuestas por los imperios europeos.",
+          "pregunta": { "q": "¿Qué país penalizó por primera vez en su historia en 2025?", "opciones": ["Burkina Faso", "Botsuana", "Santa Lucía"], "ok": 0 }
+        },
+        {
+          "id": "sala8-03",
+          "anio": "Siglo XXI",
+          "lugar": "São Paulo, Nueva York, Madrid",
+          "titulo": "Los Orgullos gigantes",
+          "texto": "La marcha de São Paulo empezó en 1997 con unas dos mil personas; en 2006 entró en el libro Guinness como la mayor del mundo, con dos millones y medio, y llena cada año la avenida Paulista. Nueva York reunió a unos cinco millones en 2019, en el cincuentenario de Stonewall. Madrid, sede mundial en 2017, convoca cada julio a cientos de miles en una de las grandes citas de Europa.",
+          "dato": "El WorldPride se celebró en Ámsterdam en 2026 y en 2028 llegará a Ciudad del Cabo.",
+          "pregunta": { "q": "¿Con cuántas personas empezó la marcha de São Paulo en 1997?", "opciones": ["Unas dos mil", "Medio millón", "Dos millones"], "ok": 0 }
+        },
+        {
+          "id": "sala8-04",
+          "anio": "1982–2026",
+          "lugar": "De San Francisco a Valencia",
+          "titulo": "Deporte sin armarios",
+          "texto": "El médico y exdecatleta olímpico Tom Waddell fundó en 1982 los Gay Games, que reunieron en San Francisco a 1350 deportistas; en 2026 se celebraron en Valencia. El futbolista inglés Justin Fashanu salió del armario en 1990 y lo pagó muy caro. En París 2024 compitieron al menos 193 deportistas abiertamente LGTBIQ+, y en Tokio Quinn, de Canadá, fue la primera persona abiertamente trans no binaria con un oro olímpico.",
+          "dato": "Una demanda impidió a Waddell usar el nombre «Olimpiadas Gay» a tres semanas de la inauguración.",
+          "pregunta": { "q": "¿Quién fundó los Gay Games?", "opciones": ["Justin Fashanu", "Tom Waddell", "Quinn"], "ok": 1 }
+        },
+        {
+          "id": "sala8-05",
+          "anio": "1978–1998",
+          "lugar": "Pistas de baile del mundo",
+          "titulo": "La banda sonora del Orgullo",
+          "texto": "La música llegó donde las leyes aún no llegaban. En 1978 Sylvester hizo bailar al mundo con «You Make Me Feel (Mighty Real)». En 1984 Bronski Beat contó en «Smalltown Boy» la huida de un chico gay de su pueblo. En 1986 Alaska y Dinarama publicaron «A quién le importa», himno en España y América Latina. Y en 1998 Dana International, mujer trans, ganó Eurovisión con «Diva».",
+          "dato": "La canción de Sylvester se conserva desde 2019 en el Registro Nacional de Grabaciones de la Biblioteca del Congreso de EE. UU.",
+          "pregunta": { "q": "¿Qué artista ganó Eurovisión en 1998?", "opciones": ["Sylvester", "Alaska", "Dana International"], "ok": 2 }
+        },
+        {
+          "id": "sala8-06",
+          "anio": "2026",
+          "lugar": "Todo el mundo",
+          "titulo": "Nada que curar",
+          "texto": "Las llamadas «terapias de conversión» prometen cambiar la orientación sexual o la identidad de género de una persona. No funcionan y dejan heridas profundas: ansiedad, culpa y depresión. La medicina lleva décadas diciendo que no hay nada que curar. Aun así, en junio de 2026 solo 17 Estados las prohibían en todo su territorio, según ILGA Mundo. España lo hizo en 2023.",
+          "dato": "Desde 2026 la ley española prevé penas de prisión para quienes las practiquen.",
+          "pregunta": { "q": "¿Cuántos Estados prohibían las «terapias de conversión» en todo su territorio en junio de 2026?", "opciones": ["17", "90", "Todos"], "ok": 0 }
+        },
+        {
+          "id": "sala8-07",
+          "anio": "2026",
+          "lugar": "Todo el mundo",
+          "titulo": "El derecho a ser quien eres",
+          "texto": "Que tu documento diga quién eres sin pasar por un juez ni por un diagnóstico sigue siendo una excepción: en junio de 2026 solo 18 Estados reconocían la identidad de género por autodeterminación en todo su territorio. Argentina abrió el camino en 2012 y España se sumó en 2023. En muchos lugares las personas trans son todavía las más expuestas a la violencia y a la pobreza.",
+          "dato": "La ley española fue aprobada por el Congreso el 16 de febrero de 2023 con 191 votos a favor.",
+          "pregunta": { "q": "¿Qué país abrió el camino de la autodeterminación de género en 2012?", "opciones": ["Argentina", "Francia", "Japón"], "ok": 0 }
+        },
+        {
+          "id": "sala8-08",
+          "anio": "Hoy",
+          "lugar": "Aquí mismo",
+          "titulo": "El espejo",
+          "texto": "La última pieza del museo no está en una vitrina. Todo lo que has visto, de Safo a Stonewall, de las Ramblas a Taipéi, lo hicieron personas corrientes que un día decidieron no esconderse o no dejar sola a otra. Ningún derecho de este recorrido cayó del cielo y ninguno está garantizado para siempre. Mírate: la siguiente sala todavía no existe, y te toca a ti escribirla.",
+          "dato": "Este museo no tiene puertas: quien llega, entra.",
+          "pregunta": { "q": "Según el museo, ¿quién consiguió los derechos del recorrido?", "opciones": ["Personas corrientes que decidieron no esconderse", "Llegaron solos con el tiempo", "Un único gobierno"], "ok": 0 }
+        }
+      ]
+    }
+  ],
+  "fuentes": {
+    "sala1": [
+      "https://en.wikipedia.org/wiki/Khnumhotep_and_Niankhkhnum",
+      "https://en.wikipedia.org/wiki/Sappho",
+      "https://en.wikipedia.org/wiki/Antinous",
+      "https://en.wikipedia.org/wiki/Eleno_de_C%C3%A9spedes",
+      "https://en.wikipedia.org/wiki/We%27wha",
+      "https://en.wikipedia.org/wiki/Two-spirit",
+      "https://es.wikipedia.org/wiki/Muxe",
+      "https://en.wikipedia.org/wiki/Hijra_(South_Asia)",
+      "https://en.wikipedia.org/wiki/Fa%CA%BBafafine",
+      "https://en.wikipedia.org/wiki/M%C4%81h%C5%AB"
+    ],
+    "sala2": [
+      "https://en.wikipedia.org/wiki/Karl_Heinrich_Ulrichs",
+      "https://en.wikipedia.org/wiki/Karl-Maria_Kertbeny",
+      "https://en.wikipedia.org/wiki/Oscar_Wilde",
+      "https://en.wikipedia.org/wiki/Scientific-Humanitarian_Committee",
+      "https://en.wikipedia.org/wiki/First_same-sex_marriage_in_Spain",
+      "https://es.wikipedia.org/wiki/Baile_de_los_cuarenta_y_uno",
+      "https://en.wikipedia.org/wiki/Institut_f%C3%BCr_Sexualwissenschaft",
+      "https://en.wikipedia.org/wiki/Society_for_Human_Rights"
+    ],
+    "sala3": [
+      "https://en.wikipedia.org/wiki/Institut_f%C3%BCr_Sexualwissenschaft",
+      "https://en.wikipedia.org/wiki/Paragraph_175",
+      "https://encyclopedia.ushmm.org/content/en/article/gay-men-under-the-nazi-regime",
+      "https://en.wikipedia.org/wiki/Alan_Turing",
+      "https://en.wikipedia.org/wiki/Lavender_Scare",
+      "https://es.wikipedia.org/wiki/Ley_de_vagos_y_maleantes",
+      "https://es.wikipedia.org/wiki/Ley_sobre_peligrosidad_y_rehabilitaci%C3%B3n_social",
+      "https://en.wikipedia.org/wiki/Homomonument"
+    ],
+    "sala4": [
+      "https://en.wikipedia.org/wiki/Compton%27s_Cafeteria_riot",
+      "https://en.wikipedia.org/wiki/Stonewall_riots",
+      "https://en.wikipedia.org/wiki/Christopher_Street_Liberation_Day",
+      "https://en.wikipedia.org/wiki/1977_Barcelona_gay_pride_demonstration",
+      "https://es.euronews.com/cultura/2026/06/28/tras-49-anos-de-lucha-espana-lidera-la-integracion-lgtbiq-asi-fue-la-primera-manifestacion",
+      "https://en.wikipedia.org/wiki/Sydney_Gay_and_Lesbian_Mardi_Gras",
+      "https://en.wikipedia.org/wiki/78ers",
+      "https://www.parliament.nsw.gov.au/news/Pages/NSW-Parliament-remembers-its-apology-to-the-78ers.aspx",
+      "https://en.wikipedia.org/wiki/Rainbow_flag_(LGBTQ)",
+      "https://es.wikipedia.org/wiki/Orgullo_de_Madrid",
+      "https://es.wikipedia.org/wiki/Marcha_del_Orgullo_CDMX"
+    ],
+    "sala5": [
+      "https://www.hiv.gov/hiv-basics/overview/history/hiv-and-aids-timeline",
+      "https://vhir.vallhebron.com/en/society/news/40-years-first-hiv-diagnosis-spain",
+      "https://en.wikipedia.org/wiki/ACT_UP",
+      "https://en.wikipedia.org/wiki/NAMES_Project_AIDS_Memorial_Quilt",
+      "https://en.wikipedia.org/wiki/Red_ribbon",
+      "https://brasil.justia.com/nacionales/leis/9-313-de-13-11-96/gdoc",
+      "https://en.wikipedia.org/wiki/Treatment_Action_Campaign",
+      "https://en.wikipedia.org/wiki/Undetectable_%3D_Untransmittable",
+      "https://en.wikipedia.org/wiki/Pre-exposure_prophylaxis_for_HIV_prevention",
+      "https://www.unaids.org/en/resources/fact-sheet"
+    ],
+    "sala6": [
+      "https://en.wikipedia.org/wiki/International_Day_Against_Homophobia,_Biphobia_and_Transphobia",
+      "https://en.wikipedia.org/wiki/Homosexuality_in_the_DSM",
+      "https://en.wikipedia.org/wiki/LGBT_rights_in_South_Africa",
+      "https://en.wikipedia.org/wiki/Same-sex_marriage_in_the_Netherlands",
+      "https://es.wikipedia.org/wiki/Matrimonio_entre_personas_del_mismo_sexo_en_Espa%C3%B1a",
+      "https://es.wikipedia.org/wiki/Matrimonio_entre_personas_del_mismo_sexo_en_Argentina",
+      "https://en.wikipedia.org/wiki/Gender_Identity_Law_(Argentina)",
+      "https://en.wikipedia.org/wiki/Thirty-fourth_Amendment_of_the_Constitution_of_Ireland",
+      "https://en.wikipedia.org/wiki/Australian_Marriage_Law_Postal_Survey",
+      "https://en.wikipedia.org/wiki/Navtej_Singh_Johar_v._Union_of_India",
+      "https://en.wikipedia.org/wiki/Same-sex_marriage_in_Taiwan",
+      "https://en.wikipedia.org/wiki/Same-sex_marriage_in_Thailand"
+    ],
+    "sala7": [
+      "https://en.wikipedia.org/wiki/Rainbow_flag_(LGBTQ)",
+      "https://en.wikipedia.org/wiki/Bisexual_flag",
+      "https://en.wikipedia.org/wiki/Transgender_flag",
+      "https://en.wikipedia.org/wiki/Asexual_flag",
+      "https://en.wikipedia.org/wiki/Intersex_flag",
+      "https://en.wikipedia.org/wiki/Non-binary_flag",
+      "https://en.wikipedia.org/wiki/Lesbian_flags"
+    ],
+    "sala8": [
+      "https://ilga.org/news/pride-month-2026-lgbti-maps-data/",
+      "https://en.wikipedia.org/wiki/Anti-Homosexuality_Act,_2023",
+      "https://en.wikipedia.org/wiki/S%C3%A3o_Paulo_Gay_Pride_Parade",
+      "https://en.wikipedia.org/wiki/Christopher_Street_Liberation_Day",
+      "https://en.wikipedia.org/wiki/WorldPride",
+      "https://es.wikipedia.org/wiki/Orgullo_de_Madrid",
+      "https://en.wikipedia.org/wiki/Gay_Games",
+      "https://en.wikipedia.org/wiki/Justin_Fashanu",
+      "https://www.nbcnews.com/nbc-out/nbc-out-proud/lgbtq-athletes-paris-olympics-rcna162518",
+      "https://en.wikipedia.org/wiki/Quinn_(soccer)",
+      "https://en.wikipedia.org/wiki/You_Make_Me_Feel_(Mighty_Real)",
+      "https://en.wikipedia.org/wiki/Smalltown_Boy",
+      "https://es.wikipedia.org/wiki/A_qui%C3%A9n_le_importa",
+      "https://en.wikipedia.org/wiki/Dana_International",
+      "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Spain"
+    ]
+  }
+}

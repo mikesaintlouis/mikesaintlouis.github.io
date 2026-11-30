@@ -1,0 +1,24 @@
+{
+  "nombre": "Ciudad de México",
+  "pais": "México",
+  "lema": "Rosa mexicano, orgullo chilango",
+  "intro": "La Ciudad de México celebró su primera marcha del Orgullo en junio de 1979 y hoy la fiesta recorre cada año el Paseo de la Reforma, del Ángel de la Independencia al Zócalo, con la Zona Rosa como barrio LGTBIQ+ de referencia. El 21 de diciembre de 2009 su Asamblea Legislativa aprobó el matrimonio entre personas del mismo sexo, en vigor desde marzo de 2010, lo que la convirtió en la primera jurisdicción de América Latina en legalizarlo.",
+  "barrios": {
+    "santamaria": "Santa María la Ribera",
+    "centro": "Centro Histórico",
+    "zonarosa": "Zona Rosa",
+    "condesa": "Roma y Condesa",
+    "coyoacan": "Coyoacán",
+    "xochimilco": "Xochimilco"
+  },
+  "landmarks": {
+    "calle_rosa": { "n": "Calle Rosa", "d": "Calle peatonal de terrazas, papel picado y arco arcoíris en el corazón de la Zona Rosa, el barrio LGTBIQ+ más conocido de la capital." },
+    "angel": { "n": "Glorieta del Ángel", "d": "Columna de la victoria coronada por un ángel dorado, inaugurada en 1910 en el Paseo de la Reforma y punto de salida de la marcha del Orgullo." },
+    "palacio_marmol": { "n": "Palacio de Mármol", "d": "Palacio de las artes de mármol blanco con triple cúpula naranja y amarilla, inaugurado en 1934 junto a la Alameda." },
+    "zocalo": { "n": "Zócalo", "d": "Plaza mayor de la ciudad, con su asta bandera monumental, la catedral y el palacio de tezontle rojo, donde termina cada año la marcha del Orgullo." },
+    "torre_latina": { "n": "Torre Latina", "d": "Rascacielos escalonado de vidrio y aluminio terminado en 1956, famoso por haber resistido los grandes sismos de 1957 y 1985." },
+    "casa_azul": { "n": "Casa Azul", "d": "Casa añil de Coyoacán con patio de cactus y pirámide, hogar de la pintora Frida Kahlo, icono del arte mexicano y de la cultura queer." },
+    "trajineras": { "n": "Canal de las Trajineras", "d": "Canal de Xochimilco surcado por barcas de colores con arcos floridos entre chinampas, Patrimonio Mundial desde 1987." },
+    "kiosco_morisco": { "n": "Kiosco Morisco", "d": "Pabellón octogonal de hierro con arcos de herradura y cúpula de cristal, creado para una exposición de 1884 y joya de la alameda de Santa María la Ribera." }
+  }
+}

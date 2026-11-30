@@ -1,0 +1,24 @@
+{
+  "nombre": "Madrid",
+  "pais": "España",
+  "lema": "De Madrid al cielo, con todos los colores",
+  "intro": "Madrid marchó por primera vez el 25 de junio de 1978, cuando unas 7.000 personas respondieron a la llamada del Frente de Liberación Homosexual de Castilla, y con los años su Orgullo creció hasta acoger el EuroPride en 2007 y el WorldPride en 2017. Su corazón es Chueca, el barrio de balcones con banderas donde cada verano arrancan las fiestas con el pregón, mientras la gran manifestación sube por el paseo del Prado y pasa junto a Cibeles camino de la plaza de Colón.",
+  "barrios": {
+    "moncloa": "Argüelles y Moncloa",
+    "malasana": "Malasaña y Chamberí",
+    "salamanca": "Barrio de Salamanca",
+    "chueca": "Chueca",
+    "austrias": "Sol y Madrid de los Austrias",
+    "retiro": "Retiro y Paseo del Prado"
+  },
+  "landmarks": {
+    "plaza_chueca": { "n": "Plaza de Chueca", "d": "Plaza de terrazas y boca de metro que recuerda al compositor Federico Chueca y da nombre al barrio LGTBIQ+ de Madrid, punto de encuentro de las fiestas del Orgullo." },
+    "plaza_zerolo": { "n": "Plaza de Pedro Zerolo", "d": "Plaza que desde 2016 lleva el nombre del activista LGTBI y concejal Pedro Zerolo, fallecido en 2015, y donde hoy se monta el escenario del pregón del Orgullo." },
+    "edificio_cupula": { "n": "Edificio de la Cúpula", "d": "Edificio inaugurado en 1911 en la esquina de la calle de Alcalá con la Gran Vía, con cúpula de pizarra y dorados coronada por una Victoria alada." },
+    "cibeles": { "n": "Cibeles", "d": "Fuente de 1782 con la diosa en su carro tirado por dos leones, delante del palacio blanco que hoy es sede del Ayuntamiento; por aquí pasa cada año la manifestación del Orgullo." },
+    "puerta_alcala": { "n": "Puerta de Alcalá", "d": "Puerta monumental de cinco vanos, tres arcos y dos pasos adintelados, que Carlos III encargó a Sabatini y que se inauguró en 1778." },
+    "estanque_retiro": { "n": "Estanque del Retiro", "d": "Gran estanque del parque del Retiro, con barcas de remo y el monumento a Alfonso XII, una columnata en hemiciclo con estatua ecuestre inaugurada en 1922." },
+    "plaza_mayor": { "n": "Plaza Mayor", "d": "Plaza porticada que Juan Gómez de Mora terminó en 1619, con la Casa de la Panadería decorada con pinturas y la estatua ecuestre de Felipe III en el centro desde 1848." },
+    "templo_debod": { "n": "Templo de Debod", "d": "Templo egipcio de unos 2.200 años que Egipto regaló a España en 1968 y que abrió en Madrid en 1972, famoso por sus atardeceres sobre la lámina de agua." }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "nombre": "Sídney",
+  "pais": "Australia",
+  "lema": "Donde la protesta se volvió carnaval",
+  "intro": "La noche del 24 de junio de 1978, una marcha festiva por Oxford Street acabó con cargas policiales y decenas de detenciones; de aquella protesta nació el Mardi Gras de Sídney, hoy uno de los grandes desfiles del Orgullo del mundo, y a sus pioneros se les conoce como «los 78ers». El Parlamento de Nueva Gales del Sur les pidió perdón en 2016, y en 2023 la ciudad acogió el WorldPride, que se despidió con unas 50.000 personas cruzando a pie el puente de la bahía.",
+  "barrios": {
+    "the-rocks": "The Rocks",
+    "centro": "Centro (CBD)",
+    "bondi": "Bondi",
+    "newtown": "Newtown",
+    "darlinghurst": "Darlinghurst y Oxford Street",
+    "paddington": "Paddington"
+  },
+  "landmarks": {
+    "taylor-square": { "n": "Taylor Square", "d": "La plaza de Oxford Street donde late el Mardi Gras, con su fuente, el viejo juzgado de arenisca y el paso de peatones arcoíris: se pintó en 2013, se borró a las pocas semanas y volvió en 2019, curvo y para quedarse." },
+    "opera": { "n": "Teatro de las velas blancas", "d": "La ópera de la bahía, inaugurada en 1973 y Patrimonio Mundial desde 2007, cuyas conchas blancas son la silueta más famosa de Australia." },
+    "puente": { "n": "Puente de la bahía", "d": "El gran arco de acero abierto en 1932, apodado «la percha»: el 5 de marzo de 2023 lo cruzaron a pie unas 50.000 personas en la marcha que cerró el WorldPride." },
+    "torre": { "n": "Torre de la corona dorada", "d": "El mirador más alto de la ciudad, abierto en 1981: una corona dorada sujeta por tirantes de acero a más de 300 metros sobre el centro." },
+    "playa": { "n": "Playa de Bondi", "d": "La media luna de arena más querida de Sídney, con sus socorristas de rojo y amarillo y la piscina de roca que el oleaje salpica desde 1929." },
+    "jardin": { "n": "Real Jardín Botánico", "d": "Fundado en 1816 junto a la bahía, es el jardín botánico más antiguo de Australia, a la sombra de enormes higueras de Bahía Moreton y entre cacatúas e ibis." },
+    "edificio-cupula": { "n": "Galería de la Reina Victoria", "d": "Un mercado neorrománico de arenisca terminado en 1898, coronado por una gran cúpula de cobre y una veintena de cupulines, hoy la galería comercial más elegante del centro." },
+    "luna": { "n": "Parque de la cara sonriente", "d": "El parque de atracciones de 1935 al que se entra por la boca de una cara gigante, con su noria, su tiovivo y sus luces a orillas de la bahía." }
+  }
+}

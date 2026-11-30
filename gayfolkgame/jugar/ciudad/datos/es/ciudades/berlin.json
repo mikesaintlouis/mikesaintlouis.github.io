@@ -1,0 +1,24 @@
+{
+  "nombre": "Berlín",
+  "pais": "Alemania",
+  "lema": "Pobre, pero libre y arcoíris",
+  "intro": "Berlín celebró su primer Orgullo, el Christopher Street Day, el 30 de junio de 1979 con unos pocos cientos de personas; hoy la marcha reúne a cientos de miles y termina ante la gran puerta de la cuadriga. En Schöneberg, alrededor de Nollendorfplatz, ya florecía en los años veinte una escena de cabarets y clubes que vivió de cerca el escritor Christopher Isherwood, vecino del barrio entre 1929 y 1933.",
+  "barrios": {
+    "tiergarten": "Tiergarten",
+    "charlottenburg": "Charlottenburg",
+    "mitte": "Mitte",
+    "alex": "Alexanderplatz",
+    "schoeneberg": "Schöneberg",
+    "kreuzberg": "Kreuzberg y Friedrichshain"
+  },
+  "landmarks": {
+    "nollendorfplatz": { "n": "Nollendorfplatz", "d": "Plaza del barrio arcoíris con su estación elevada de metro de 1902, cuya cúpula se ilumina con los colores de la bandera y donde un triángulo rosa recuerda desde 1989 a las víctimas homosexuales del nazismo." },
+    "puerta_cuadriga": { "n": "Puerta de la Cuadriga", "d": "Puerta neoclásica de columnas dóricas coronada por un carro de cuatro caballos, símbolo de la ciudad reunificada y meta de la marcha del Orgullo." },
+    "columna_victoria": { "n": "Columna de la Victoria", "d": "Columna rodeada de cañones dorados y rematada por una figura alada de oro en el centro del gran parque; su nombre alemán da título a la revista queer más veterana de Berlín." },
+    "torre_esfera": { "n": "Torre de la Esfera", "d": "Torre de televisión de 1969 con una esfera de acero facetado y antena rojiblanca, el punto más alto de la ciudad y brújula de todo Berlín." },
+    "galeria_muro": { "n": "Galería del Muro", "d": "El tramo más largo que queda en pie del Muro, cubierto de murales desde 1990 junto al río Spree y al puente de ladrillo de dos torres." },
+    "cupula_cristal": { "n": "Parlamento de la Cúpula de Cristal", "d": "Sede del parlamento alemán, un palacio de cuatro torres al que en 1999 se añadió una cúpula transparente con rampa en espiral abierta a la ciudadanía." },
+    "iglesia_recuerdo": { "n": "Iglesia del Recuerdo", "d": "Torre en ruinas tras los bombardeos de 1943, conservada como aviso contra la guerra junto a la torre y la nave modernas de vidrio azul inauguradas en 1961." },
+    "memorial_beso": { "n": "Memorial del Beso", "d": "Bloque de hormigón inclinado en el borde del parque, inaugurado en 2008 en memoria de los homosexuales perseguidos por el nazismo; por su ventana se ve una película de un beso." }
+  }
+}
